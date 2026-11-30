@@ -1,7 +1,7 @@
 # Prototipo di allineamento riga per riga
 
 *Chirurgia*, Libro V — volgarizzamento italo-romanzo in caratteri greci (testimone Guelf, cc. 140r–157r).
-Responsabile del prototipo: Antonio Pagliara (PhD candidate, Dottorato in Italianistica, Dipartimento di Studi Umanistici, Università Ca’ Foscari Venezia). Diritti di Antonio Pagliara, licenza CC BY-SA 4.0.
+Responsabile del prototipo: Antonio Pagliara (PhD candidate, Dottorato in Italianistica, Dipartimento di Studi Umanistici, Università Ca’ Foscari Venezia). Diritti di Antonio Pagliara: edizione, dati e documentazione con licenza CC BY-SA 4.0, codice con licenza MIT (vedi il file `LICENSE`).
 
 **Avvertenza.** Il lavoro è un *work in progress* realizzato con l’ausilio dell’intelligenza artificiale e non è ancora stato sottoposto a revisione.
 

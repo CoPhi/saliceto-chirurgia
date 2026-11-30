@@ -1,6 +1,41 @@
+This repository is released under two licenses. All rights belong to
+Antonio Pagliara.
+
+Copyright (c) 2026 Antonio Pagliara
+
+1. Edition, data and documentation: CC BY-SA 4.0
+2. Software: MIT License
+
+
+1. EDITION, DATA AND DOCUMENTATION
+----------------------------------
+
+Applies to the texts of the edition and everything derived from them:
+the contents of sources/, data/ and documentation/, the README, and the
+texts published in docs/index.html (transcription in Greek characters,
+transliteration, interpretive transcription, notes).
+
+Copyright (c) 2026 Antonio Pagliara
+
+Licensed under the Creative Commons Attribution-ShareAlike 4.0
+International License (CC BY-SA 4.0). You may share and adapt the
+material for any purpose, provided that you give appropriate credit,
+indicate if changes were made, and distribute your contributions under
+the same license.
+
+Full text of the license:
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+
+2. SOFTWARE
+-----------
+
+Applies to the source code: the contents of scripts/ and the page
+template, style sheet and script embedded in docs/index.html.
+
 MIT License
 
-Copyright (c) 2026 Collaborative Philology
+Copyright (c) 2026 Antonio Pagliara
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
