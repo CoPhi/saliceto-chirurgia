@@ -165,26 +165,31 @@ def translit(chars):
 
 # ------------------------------------------------- chiavi per l'allineamento
 
-def squeeze(pairs):
-    out = []
-    for k, ref in pairs:
-        if out and out[-1][0] == k and k.isalpha():
+def squeeze(triples):
+    """Riduce le lettere doppie, ma solo all'interno della stessa parola:
+    una parola di una sola lettera (e, a, o) non deve fondersi con la vicina."""
+    out, prev = [], None
+    for k, ref, tok in triples:
+        if out and out[-1][0] == k and k.isalpha() and tok == prev:
             continue
         out.append((k, ref))
+        prev = tok
     return out
 
 
 def greek_key(units):
     """units: lista di (carattere, riferimento). Restituisce una chiave
     fonetica approssimata, con il riferimento di ogni carattere chiave."""
-    b = []
+    b, tok = [], 0
     for ch, ref in units:
         if "\ue100" <= ch <= "\ue8ff":
-            b.append((ch, ref))
+            b.append((ch, ref, tok))
             continue
+        if ch.isspace():
+            tok += 1
         for d in U.normalize("NFD", ch.lower()):
             if d in BASE:
-                b.append((d, ref))
+                b.append((d, ref, tok))
     two = {"ου": "u", "αι": "e", "ει": "i", "οι": "i", "μπ": "b", "ντ": "d",
            "γγ": "g", "γκ": "g", "τζ": "z", "αυ": "av", "ευ": "ev"}
     cross = {"ου": "uu", "αι": "ee", "ει": "ii", "οι": "ii", "μπ": "mb", "ντ": "nd",
@@ -196,27 +201,29 @@ def greek_key(units):
     out, i = [], 0
     while i < len(b):
         pair = b[i][0] + (b[i + 1][0] if i + 1 < len(b) else "")
-        if pair in two and b[i][1] == b[i + 1][1]:
-            out.extend((k, b[i][1]) for k in two[pair])
+        same = i + 1 < len(b) and b[i][2] == b[i + 1][2]
+        if pair in two and same and b[i][1] == b[i + 1][1]:
+            out.extend((k, b[i][1], b[i][2]) for k in two[pair])
             i += 2
-        elif pair in cross:  # digramma a cavallo di due righi: un valore per rigo
-            out.append((cross[pair][0], b[i][1]))
-            out.append((cross[pair][1], b[i + 1][1]))
+        elif pair in cross and same:  # digramma a cavallo di due righi: un valore per rigo
+            out.append((cross[pair][0], b[i][1], b[i][2]))
+            out.append((cross[pair][1], b[i + 1][1], b[i][2]))
             i += 2
         else:
-            out.append((one.get(b[i][0], b[i][0]), b[i][1]))
+            out.append((one.get(b[i][0], b[i][0]), b[i][1], b[i][2]))
             i += 1
     return squeeze(out)
 
 
 def latin_key(units):
+    """units: lista di (carattere, riferimento, parola)."""
     out, depth = [], 0
-    s = [(U.normalize("NFD", ch.lower())[0] if ch != "ç" and ch != "Ç" else "z", ref)
-         for ch, ref in units]
+    s = [("z" if ch in "çÇ" else U.normalize("NFD", ch.lower())[0], ref, tok)
+         for ch, ref, tok in units]
     i = 0
     while i < len(s):
-        ch, ref = s[i]
-        nxt = "".join(c for c, _ in s[i + 1:i + 4])
+        ch, ref, tok = s[i]
+        nxt = "".join(c for c, _, _ in s[i + 1:i + 4])
         if ch == "[":
             depth += 1
         elif ch == "]":
@@ -224,9 +231,9 @@ def latin_key(units):
         elif depth:
             pass
         elif "\ue100" <= ch <= "\ue8ff":
-            out.append((ch, ref))
+            out.append((ch, ref, tok))
         elif ch == "q":
-            out.append(("c", ref))
+            out.append(("c", ref, tok))
             if nxt.startswith("(u)"):
                 i += 3
             elif nxt.startswith("u"):
@@ -234,13 +241,13 @@ def latin_key(units):
         elif ch == "h":
             pass
         elif ch in "jy":
-            out.append(("i", ref))
+            out.append(("i", ref, tok))
         elif ch == "x":
-            out.append(("s", ref))
+            out.append(("s", ref, tok))
         elif ch == "k":
-            out.append(("c", ref))
+            out.append(("c", ref, tok))
         elif ch.isalpha():
-            out.append((ch, ref))
+            out.append((ch, ref, tok))
         i += 1
     return squeeze(out)
 
@@ -260,6 +267,85 @@ def align(gk, ik):
             for j in range(j1, j2):
                 m[j] = min(i1, len(a) - 1)
     return m, eq
+
+
+def refine(glines):
+    """Rifinitura locale ai confini di rigo. Una parola passa al rigo vicino, oppure
+    viene divisa se la parola greca è spezzata, quando così ciascun rigo
+    interpretativo somiglia di più al proprio rigo greco."""
+    for ln in glines:
+        ln["gkey"] = "".join(k for k, _ in greek_key([(c[0], 0) for c in ln["chars"] if c[0] != NOTE]))
+
+    def cost(ln, words):
+        return Levenshtein.distance(ln["gkey"], "".join(w["key"] for w in words))
+
+    def split_end(words):
+        return bool(words) and bool(words[-1]["chars"]) and words[-1]["chars"][-1][0] == HY
+
+    def cut(w, pos):
+        """Divide la parola prima del suo pos-esimo carattere chiave."""
+        ci = w["kc"][pos][0]
+        while ci > 0 and w["chars"][ci - 1][0] in "([<" + NOTE:
+            ci -= 1
+        if ci == 0:
+            return None
+        one = dict(w, chars=w["chars"][:ci] + [(HY, frozenset(), None)],
+                   kc=[(c, k) for c, k in w["kc"] if c < ci])
+        two = dict(w, chars=w["chars"][ci:], kc=[(c - ci, k) for c, k in w["kc"] if c >= ci])
+        for part in (one, two):
+            part["key"] = "".join(k for _, k in part["kc"])
+        two.pop("rubric", None)
+        two.pop("pstart", None)
+        return (one, two) if one["key"] and two["key"] else None
+
+    moved = cuts = 0
+    for _ in range(3):
+        changed = False
+        for a, b in zip(glines, glines[1:]):
+            wa, wb = a["words"], b["words"]
+            if not wa or not wb or split_end(wa):
+                continue
+            best, pick = cost(a, wa) + cost(b, wb), None
+            # ultima parola di a (con le integrazioni che la seguono) → inizio di b
+            ka = len(wa) - 1
+            while ka > 0 and not wa[ka]["key"]:
+                ka -= 1
+            if ka > 0 and wa[ka]["key"]:
+                c = cost(a, wa[:ka]) + cost(b, wa[ka:] + wb)
+                if c < best:
+                    best, pick = c, (wa[:ka], wa[ka:] + wb, "move")
+            # prima parola di b (con le integrazioni che la precedono) → fine di a
+            kb = 0
+            while kb < len(wb) - 1 and not wb[kb]["key"]:
+                kb += 1
+            if kb < len(wb) - 1 and wb[kb]["key"] and not split_end(wb[:kb + 1]) \
+                    and not any(w.get("pstart") for w in wb[:kb + 1]):
+                c = cost(a, wa + wb[:kb + 1]) + cost(b, wb[kb + 1:])
+                if c < best:
+                    best, pick = c, (wa + wb[:kb + 1], wb[kb + 1:], "move")
+            # parola greca spezzata e nessuna divisione nell'interpretativa
+            if b["cont"]:
+                for side, k in (("a", len(wa) - 1), ("b", 0)):
+                    w = (wa if side == "a" else wb)[k]
+                    if w["chars"] and w["chars"][-1][0] == HY:
+                        continue
+                    for pos in range(1, len(w.get("kc", []))):
+                        parts = cut(w, pos)
+                        if not parts:
+                            continue
+                        na = (wa[:-1] if side == "a" else wa) + [parts[0]]
+                        nb = [parts[1]] + (wb if side == "a" else wb[1:])
+                        c = cost(a, na) + cost(b, nb)
+                        if c < best:
+                            best, pick = c, (na, nb, "cut")
+            if pick:
+                a["words"], b["words"] = pick[0], pick[1]
+                moved += pick[2] == "move"
+                cuts += pick[2] == "cut"
+                changed = True
+        if not changed:
+            break
+    return moved, cuts
 
 
 # ---------------------------------------------------------------- struttura
@@ -433,9 +519,8 @@ def main():
         iunits = []
         for wi, w in enumerate(words):
             if w["anchor"]:
-                iunits.extend((anchor_char(w["anchor"]), (wi, None)) for _ in range(3))
-            iunits.extend((c[0], (wi, ci)) for ci, c in enumerate(w["chars"]) if c[0] != NOTE)
-            iunits.append((" ", (wi, None)))
+                iunits.extend((anchor_char(w["anchor"]), (wi, None), wi) for _ in range(3))
+            iunits.extend((c[0], (wi, ci), wi) for ci, c in enumerate(w["chars"]) if c[0] != NOTE)
         gk, ik = greek_key(gunits), latin_key(iunits)
         m, eq = align(gk, ik)
         wline, wtot, weq = {}, {}, {}
@@ -443,9 +528,10 @@ def main():
         for _, li in gk:
             ltot[li] = ltot.get(li, 0) + 1
         wkeys = {}
-        for j, (_, (wi, ci)) in enumerate(ik):
+        for j, (kc, (wi, ci)) in enumerate(ik):
             if ci is not None:
                 wkeys.setdefault(wi, []).append((j, ci))
+                words[wi].setdefault("kc", []).append((ci, kc))
             wline.setdefault(wi, gk[m[j]][1])
             wtot[wi] = wtot.get(wi, 0) + 1
             if eq[j]:
@@ -499,17 +585,24 @@ def main():
                             cur = lj
             start = 0
             for ci, lj in cuts + [(len(w["chars"]), None)]:
-                part = dict(w, chars=w["chars"][start:ci])
+                part = dict(w, chars=w["chars"][start:ci],
+                            kc=[(c - start, k) for c, k in w.get("kc", []) if start <= c < ci])
+                part["key"] = "".join(k for _, k in part["kc"])
+                if start:
+                    part.pop("pstart", None)
                 if start:
                     part.pop("rubric", None)
                 if lj is not None:
                     part["chars"] = part["chars"] + [(HY, frozenset(), None)]
                 glines[li]["words"].append(part)
-                if part.get("rubric"):
-                    rubrics.append(li)
                 last = li
                 if lj is not None:
                     li, start = lj, ci
+
+    moved = refine(glines)
+    for ln in glines:
+        if any(w.get("rubric") for w in ln["words"]):
+            rubrics.append(ln["idx"])
 
     # ------------------------------------------------------------ uscita dati
     def plain(chars):
@@ -552,6 +645,7 @@ def main():
 
     empty = sum(1 for ln in glines if not ln["words"])
     print("righe: %d  note: %d  righe senza interpretativa: %d" % (len(glines), len(notes), empty))
+    print("rifinitura locale: %d parole spostate, %d divise" % moved)
     print("problemi di numerazione: %d" % len(problems))
     for p in problems:
         print("  -", p)

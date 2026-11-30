@@ -68,13 +68,16 @@ La trascrizione interpretativa non porta i fine rigo. Per distribuirla sui righi
 
 1. greco e interpretativa sono ridotti a una chiave fonetica approssimata (per esempio ου → u, αι → e, μπ → b, ντ → d, τζ → z, κ → c; nell’interpretativa ç → z, q(u) → c, caduta di h; le integrazioni fra parentesi quadre sono escluse perché non hanno corrispondenza nel greco);
 2. le due chiavi sono allineate carattere per carattere (distanza di Levenshtein, libreria `rapidfuzz`), blocco per blocco; le indicazioni di carta presenti in entrambi gli strati servono da ancore;
-3. ogni parola è assegnata al rigo del suo primo carattere coincidente; le integrazioni seguono la parola successiva.
+3. ogni parola è assegnata al rigo del suo primo carattere coincidente; le integrazioni seguono la parola successiva;
+4. una rifinitura locale riesamina ogni confine fra due righi: la parola che sta sul confine passa al rigo vicino (o viene divisa, se la parola greca è spezzata) quando così ciascun rigo interpretativo somiglia di più al proprio rigo greco.
+
+Le lettere doppie sono ridotte a una sola soltanto all’interno della stessa parola. In una prima versione la riduzione scavalcava i confini di parola: una congiunzione di una lettera (αἰ, ἐ = «e»; ἀ = «a»; ὅ = «o») a fine rigo si fondeva con la vocale finale della parola precedente e finiva sul rigo successivo. Il difetto riguardava 21 punti (per esempio c. 140r, rr. 3–4) ed è stato corretto; resta dubbio un solo caso, c. 150v¹ r. 27, dove il rigo greco si chiude con σοῦπερφλουητάτ ἐ e l’interpretativa legge «superfluitat(e)» seguita da «e» sul rigo successivo.
 
 Nei passi che il copista ha scritto due volte e che l’interpretativa riporta una volta sola (cc. 147v–148r, c. 148v²; note 220, 231, 245) i righi ripetuti restano senza interpretativa (93 righi in tutto, indicati con un trattino lungo). Ai margini di questi passi qualche parola può risultare spostata di un rigo.
 
 ## 7. Divisione delle parole
 
-La divisione segue la parola greca: quando una parola greca è spezzata fra due righi (nel documento, segno di fine rigo senza spazi né prima né dopo), la parola interpretativa è divisa nel punto corrispondente (κα | ουτεριζατιὸν → ca- | uterization). Le divisioni sono 559.
+La divisione segue la parola greca: quando una parola greca è spezzata fra due righi (nel documento, segno di fine rigo senza spazi né prima né dopo), la parola interpretativa è divisa nel punto corrispondente (κα | ουτεριζατιὸν → ca- | uterization). Le divisioni sono 563.
 
 - Il trattino grigio a fine rigo è un segnale redazionale aggiunto dalla pagina; non è nel manoscritto né nei dati (`parola_spezzata_a_fine_rigo` lo segnala).
 - Se al fine rigo greco corrisponde in italiano un confine di parola (ντε | μεδιτζύναι → de | mediçine), non c’è divisione.

@@ -1,6 +1,6 @@
 carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_rigo
-140r,,3,Κάπλ πρίμω · ντὲ μενατιῶναι · αἰ,Kápl prímw : ntè menatiw̃nai : ai͗,Cap(itu)l(o) primo: de menatione,False
-140r,,4,οὔτειλοι · αί νετζεσάριοι · ἀ κα,oy͗́teiloi : aí netzesárioi : a͗ ka,e utili e neçesarii a ca,True
+140r,,3,Κάπλ πρίμω · ντὲ μενατιῶναι · αἰ,Kápl prímw : ntè menatiw̃nai : ai͗,Cap(itu)l(o) primo: de menatione e,False
+140r,,4,οὔτειλοι · αί νετζεσάριοι · ἀ κα,oy͗́teiloi : aí netzesárioi : a͗ ka,utili e neçesarii a ca,True
 140r,,5,ουτεριζατιὸν ἐ ντὲ φυνοιτιὸν ντέλ,oyterizatiòn e͗ ntè fynoitiòn ntél,uterization e [de la] definition del,False
 140r,,6,καουτέριο ·,kaoytério :,cauterio.,False
 140r,,7,Κάπλ σεγούντο ντὲ φόρμαι · κῶνβε,Kápl segoýnto ntè fórmai : kw̃nve,Cap(itu)l(o) segundo: de forme [de li strumenti] conve,True
@@ -95,8 +95,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 141r,1,2,τζῶε · λα ντισπωσιτιοῦν · ντεκέλα,tzw̃e : la ntispwsitioỹn : ntekéla,çoè la dispositiun de q(u)ela,False
 141r,1,3,ἔρρα τενούτα · πὲρ κέλα ματαί,e͗́rra tenoýta : pèr kéla mataí,[che] erra tenuta per q(u)ela mate,True
 141r,1,4,ρια · νῶ ἔσερ · ε̃τ ἔρα άπελάτα,ria : nw̃ e͗́ser : ẽt e͗́ra ápeláta,ria <no> [in] eser. Et era apelata,False
-141r,1,5,κέλα ματέρια · κουρατιὸν · ἐ ὴν,kéla matéria : koyratiòn : e͗ j̀n,q(u)ela materia [de] curation [per lo contrario per via de remotione]. E inperçoché,False
-141r,1,6,περτζῶ καὶ πρέντια ντὲ ἀλκούνα,pertzw̃ kaì préntia ntè a͗lkoýna,pre[se]ntia de alcuna,False
+141r,1,5,κέλα ματέρια · κουρατιὸν · ἐ ὴν,kéla matéria : koyratiòn : e͗ j̀n,q(u)ela materia [de] curation [per lo contrario per via de remotione]. E,False
+141r,1,6,περτζῶ καὶ πρέντια ντὲ ἀλκούνα,pertzw̃ kaì préntia ntè a͗lkoýna,inperçoché pre[se]ntia de alcuna,False
 141r,1,7,ματέρια κ(αὶ) φὰ λόμω · τένε · ντισ,matéria k(aì) fà lómw : téne : ntis,materia ch(e) fa [e] l’omo tene dis,True
 141r,1,8,σποσιτιὸν · ἀλὸ ἔσερ λα ρεμωντιὸν,spositiòn : a͗lò e͗́ser la remwntiòn,"position a lo eser, la remotion",False
 141r,1,9,ντὲ κέλω μεδεσίμω · σερὰ ντιστρουκτιὸν ·,ntè kélw medesímw : serà ntistroyktiòn :,de q(u)ela medesima serà [casion de la] distruction,False
@@ -154,8 +154,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 141r,2,29,οὔμωροι · έ ἀγγιούσθα λὸ καουτέ,oy͗́mwroi : é a͗ggioýsẗa lò kaoyté,umori e agiusta lo caute,True
 141r,2,30,ριο · ὲ ἠν περτζῶ · ἠν τοῦται μαλή,rio : è j͗n pertzw̃ : j͗n toỹtai malj́,rio. E inperçò in tute mali,True
 141r,2,31,τζιαι · έ <ἠν τοῦται> κου ματέρια · έ ἤν,tziai : é <j͗n toỹtai> koy matéria : é j͗́n,zie e cu(n) materia e in,False
-141r,2,32,τούτω τέμπω πόνω έσερ φάται · έ,toýtw témpw pónw éser fátai : é,tuto tempo pono eser fate.,False
-141v,1,1,ἀπάραι λα μπονητάτε · σώα · τζὰ,a͗párai la mponjtáte : sẃa : tzà,E apare [bene per] la bonitate soa çà,False
+141r,2,32,τούτω τέμπω πόνω έσερ φάται · έ,toýtw témpw pónw éser fátai : é,tuto tempo pono eser fate. E,False
+141v,1,1,ἀπάραι λα μπονητάτε · σώα · τζὰ,a͗párai la mponjtáte : sẃa : tzà,apare [bene per] la bonitate soa çà,False
 141v,1,2,δείτα ἐν ντὲ τερμυνάτα · καὶ ειν τού,deíta e͗n ntè termynáta : kaì ein toý,dita e determinata che in tu,True
 141v,1,3,τω · τεμπῶ σὲ πῶ φάρε · ἀγγιουταμ(έν),tw : tempw̃ sè pw̃ fáre : a͗ggioytam(én),to tempo se pò fare agiutam(en),True
 141v,1,4,τω · σένζα λετζιώναι · ἐ περτζῶ · ντέ,tw : sénza letziẃnai : e͗ pertzw̃ : nté,to senza lesione. E perçò de,True
@@ -322,8 +322,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 142v,2,6,ῶναι · ὅ ὴνπλαστρατιώναι · σί σαι πότ,w̃nai : o͑́ j̀nplastratiẃnai : sí sai pót,"one o inplastratione, sì se pot(e)",False
 142v,2,7,σαικούραμέντε · κὰουτεριζάραι · εἰν,saikoýraménte : kàoyterizárai : ei͗n,securamente cauterizare in,False
 142v,2,8,κέλω λόκω · ντὸλορόζω · ὅ σερὰ νερβό,kélw lókw : ntòlorózw : o͑́ serà nervó,q(u)elo. [E se lo] loco doloroso o serà nervo,True
-142v,2,9,τζω · κωσὺ κόμω σερὰ λο λυνόγιο · ὅ,tzw : kwsỳ kómw serà lo lynógio : o͑́,"so, così como serà lo ginogio",False
-142v,2,10,λα σκείνα · νῶ σία φοράτα · λὰσπὲ,la skeína : nw̃ sía foráta : làspè,"o [lo gomito o] la schina, no sia forata la spe",True
+142v,2,9,τζω · κωσὺ κόμω σερὰ λο λυνόγιο · ὅ,tzw : kwsỳ kómw serà lo lynógio : o͑́,"so, così como serà lo ginogio o",False
+142v,2,10,λα σκείνα · νῶ σία φοράτα · λὰσπὲ,la skeína : nw̃ sía foráta : làspè,"[lo gomito o] la schina, no sia forata la spe",True
 142v,2,11,συτούδυνε · ντελα κῶτενα · ντελὸ κα,sytoýdyne : ntela kw̃tena : ntelò ka,situdine de la cotena de lo ca,True
 142v,2,12,ουτέριο · περῶ κ(αὶ) λοι νέρβοι · ἐ λαὶ ἀρ,oytério : perw̃ k(aì) loi nérvoi : e͗ laì a͗r,"uterio, peroch(é) li nervi e le ar",True
 142v,2,13,ταρίαι · νῶ σίεναι πιαγάται · ὅ λοι ράδιζαι,taríai : nw̃ síenai piagátai : o͑́ loi rádizai,tarie no siene piagate o li radise,False
@@ -345,8 +345,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 142v,2,29,φαιτάραι · ὲ κέστα καουτεριζατιὸν · ἀ,faitárai : è késta kaoyterizatiòn : a͗,fetare e q(u)esta cauterization a,False
 142v,2,30,οὔνα · μαλωτία · κ(αὶ) σεδίτζαι κωρύγια,oy͗́na : malwtía : k(aì) sedítzai kwrýgia,una malotia ch(e) se diçe corigia,False
 142v,2,31,<αὶ <κέστα καουτεριζάτιον> ἀμολτιπληκα,<aì <késta kaoyterizátion> a͗moltipljka,e a moltiplica,True
-142v,2,32,τιὸν ντὲ κέστα ἤν λὸ τζερβέλω · ὅ <άν>,tiòn ntè késta j͗́n lò tzervélw : o͑́ <án>,tion de q(u)esta in lo çervelo,False
-143r,1,1,ἀ ντολόρε · ντελοι ντέντοι · ἐ ντελοι λώκοι ·,a͗ ntolóre : nteloi nténtoi : e͗ nteloi lẃkoi :,"o a dolore de li denti e de li lochi,",False
+142v,2,32,τιὸν ντὲ κέστα ἤν λὸ τζερβέλω · ὅ <άν>,tiòn ntè késta j͗́n lò tzervélw : o͑́ <án>,tion de q(u)esta in lo çervelo o,False
+143r,1,1,ἀ ντολόρε · ντελοι ντέντοι · ἐ ντελοι λώκοι ·,a͗ ntolóre : nteloi nténtoi : e͗ nteloi lẃkoi :,"a dolore de li denti e de li lochi,",False
 143r,1,2,έ ὰ τοῦτα μαλωτία · λὰ κάλαι · ντεβέ,é à toỹta malwtía : là kálai : ntevé,e a tuta malotia la q(u)ale deve,True
 143r,1,3,ναι · πέρ φραδώραι · έ οὑμηδυτάτε ·,nai : pér fradẃrai : é oy͑mjdytáte :,ne per fredore e umiditate,False
 143r,1,4,ντε τζερβέλω · κωσὺ κόμω · ἐ ἀ παρι,nte tzervélw : kwsỳ kómw : e͗ a͗ pari,"de çervelo, così como è a pari",True
@@ -394,8 +394,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 143r,2,14,έ ανκόρα · ἄναι πίνα · σώπρα λὸ πε,é ankóra : a͗́nai pína : sẃpra lò pe,e ancora [in] anepina. Sopra lo pe,True
 143r,2,15,τενέγιο · ἐ ντὲ σούτω · λὸ ἡνπρυντζάλω ·,tenégio : e͗ ntè soýtw : lò j͑npryntzálw :,"tenegio e de suto lo inbrisalo,",False
 143r,2,16,έ ανκούρα · σεμπλάνται · ντελο στόμα,é ankoýra : semplántai : ntelo stóma,e ancura semblante [in la boca] de lo stoma,True
-143r,2,17,κο · σε φάνω κὰουτέριοι ντελ στρομεντω,ko : se fánw kàoytérioi ntel stromentw,"co, se fano cauterii del stromento [clavale] el q(u)ale è",False
-143r,2,18,έλ κάλαι ὲ · ἠν πρεμοῦτο · εἰν μέζω <ντελ,él kálai è : j͗n premoỹto : ei͗n mézw <ntel,inpremuto in mezo [modo] e,False
+143r,2,17,κο · σε φάνω κὰουτέριοι ντελ στρομεντω,ko : se fánw kàoytérioi ntel stromentw,"co, se fano cauterii del stromento [clavale]",False
+143r,2,18,έλ κάλαι ὲ · ἠν πρεμοῦτο · εἰν μέζω <ντελ,él kálai è : j͗n premoỹto : ei͗n mézw <ntel,el q(u)ale è inpremuto in mezo [modo] e,False
 143r,2,19,πῶει τενέγιο · ὲ λὸ ἥνπρικόλω · έ> εἰν λα,pw̃ei tenégio : è lò j͑́nprikólw : é> ei͗n la,,False
 143r,2,20,μαλωτία ντὲ εἰν δρόποικοι ὲ ειν τελα,malwtía ntè ei͗n drópoikoi è ein tela,in la malotia de idropici e in de la,False
 143r,2,21,κώλικα ντέ σούπρα λὸ φυγάτω · έν,kẃlika nté soýpra lò fygátw : én,colica. De supra lo figato e,False
@@ -455,8 +455,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 143v,2,11,ζω · ντὲ σάνγγαι ντὲ λαι άρταρὶαι ·,zw : ntè sánggai ntè lai ártarìai :,so de sang(u)e de le artarie,False
 143v,2,12,ἐ ντελ(ε υ)έναι · λὲ κάλαι λεγγέραμέντε,e͗ ntel(e y)énai : lè kálai leggéraménte,"e de l(e v)ene, lo q(u)ale legeramente",False
 143v,2,13,νῶ σε ρεστρήνγγε · ἐ ὴν περτζῶ λὸ φλού,nw̃ se restrj́ngge : e͗ j̀n pertzw̃ lò floý,no se restringe. E inperçò lo flu,True
-143v,2,14,ζω · ντέλ σάνγγε · ντὲ λε ἀρταρίαι · ἐν,zw : ntél sángge : ntè le a͗rtaríai : e͗n,so del sang(u)e de le artarie,False
-143v,2,15,ντε λ(ε υ)έναι · νῶσαι ρεστρύνγγαι · σενῶ,nte l(e y)énai : nw̃sai restrýnggai : senw̃,e de l(e v)ene no se restringe se no,False
+143v,2,14,ζω · ντέλ σάνγγε · ντὲ λε ἀρταρίαι · ἐν,zw : ntél sángge : ntè le a͗rtaríai : e͗n,so del sang(u)e de le artarie e,False
+143v,2,15,ντε λ(ε υ)έναι · νῶσαι ρεστρύνγγαι · σενῶ,nte l(e y)énai : nw̃sai restrýnggai : senw̃,de l(e v)ene no se restringe se no,False
 143v,2,16,πὲρ άλκούναι μανέραι · δείται ·,pèr álkoýnai manérai : deítai :,per alcune [de le q(u)atro] manere dite,False
 143v,2,17,τζίωε · πὲρ ἒξτρακτιῶναι · ντελαυένα,tzíwe : pèr e͗̀xtraktiw̃nai : ntelayéna,çioè per extractione de la vena,False
 143v,2,18,ὁ περ λα λυγατιὸν · ντὲ κέλα · ὅ περ ὁ,o͑ per la lygatiòn : ntè kéla : o͑́ per o͑,o per la ligation de q(u)ela; o per o,True
@@ -489,8 +489,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 144r,1,13,ὰλλἄ φείναι · κωσὺ κόμω αὶ δείτω ·,àlla͗́ feínai : kwsỳ kómw aì deítw :,alla fine così como è dito,False
 144r,1,14,κοῦν καουτέριο ντὲ φόκω · έ ά,koỹn kaoytério ntè fókw : é á,cun cauterio de foco. E a,True
 144r,1,15,πρέσω κοῦν βέν σαπέραι · κάντοι,présw koỹn vén sapérai : kántoi,preso cunven sapere q(u)anti,False
-144r,1,16,καουτέριοι · σε πόταινο φάραι · ἐ,kaoytérioi : se pótaino fárai : e͗,cauterii se poteno fare,False
-144r,1,17,ἤν σπεσζιάλαι · μέμπραι έ ντα εἰν,j͗́n spesziálai : mémprai é nta ei͗n,e in speçiale membre e da in,True
+144r,1,16,καουτέριοι · σε πόταινο φάραι · ἐ,kaoytérioi : se pótaino fárai : e͗,cauterii se poteno fare e,False
+144r,1,17,ἤν σπεσζιάλαι · μέμπραι έ ντα εἰν,j͗́n spesziálai : mémprai é nta ei͗n,in speçiale membre e da in,True
 144r,1,18,στρομέντοι · πρόπριοι λοι κάλοι,stroméntoi : próprioi loi káloi,"stromenti proprii, li q(u)ali",False
 144r,1,19,κὰουτέριοι · μεγάντερ φάτει ντὲ,kàoytérioi : megánter fátei ntè,cauterii [sun] megia de [cauteri] r[e]fati de,False
 144r,1,20,<ντὲ> φέρω · ἐ τάντω ρὲ φάται · ντέ,<ntè> férw : e͗ tántw rè fátai : nté,fero e tanto refati de,False
@@ -523,8 +523,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 144r,2,15,νΤὲ λαὶ μεδυτζείναι · ρὲπὲρκωσίβαι ·,nTè laì medytzeínai : rèpèrkwsívai :,De le mediçine repercosive,False
 144r,2,16,ἐκὼνφορτατίβαι · ἀλκούναι σοῦν,e͗kẁnfortatívai : a͗lkoýnai soỹn,e confortative alcune sun,False
 144r,2,17,άλ ντὲσκωνφορτάντε · ἐ κωνβὲν · ἀ,ál ntèskwnfortánte : e͗ kwnvèn : a͗,[calide e alcune sun freide. C]alde <s>confortante e conven a,True
-144r,2,18,λλαὶ ματούρατίβαι · φραίειδαι · ἐ,llaì matoýratívai : fraíeidai : e͗,lle maturative freide,False
-144r,2,19,λὸ κομενζαμέντο · φραίειδαι · κωνβὲν,lò komenzaménto : fraíeidai : kwnvèn,e [in] lo comenzamento. Freide conven,False
+144r,2,18,λλαὶ ματούρατίβαι · φραίειδαι · ἐ,llaì matoýratívai : fraíeidai : e͗,lle maturative freide e,False
+144r,2,19,λὸ κομενζαμέντο · φραίειδαι · κωνβὲν,lò komenzaménto : fraíeidai : kwnvèn,[in] lo comenzamento. Freide conven,False
 144r,2,20,ἀλαὶ ματουρατίυαι κάλδαι · αἰ εἰν,a͗laì matoyratíyai káldai : ai͗ ei͗n,a le maturative calde e in,False
 144r,2,21,λο κουμεντζαμέντο · αἰ εἰν τοῦτω · ντὲ,lo koymentzaménto : ai͗ ei͗n toỹtw : ntè,lo cumençamento e in tuto de,True
 144r,2,22,σκορυμέντω · ντὲ οὑμώραι · ἐ νταὶ μέμ,skoryméntw : ntè oy͑mẃrai : e͗ ntaì mém,scorimento de umore e de mem,True
@@ -553,8 +553,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 144v,1,14,οὔνα · ὄλιο ντέ ἀνσέζω οὔνζα,oy͗́na : o͗́lio nté a͗nsézw oy͗́nza,una; olio de ase[n]zo unza,False
 144v,1,15,οὔνα βύνω ἄγρω · οὔνζαι κά,oy͗́na výnw a͗́grw : oy͗́nzai ká,una; vino agro unze q(u)a,True
 144v,1,16,τουωρ · φαρίνα ντελούπινοι · τάν,toywr : farína nteloýpinoi : tán,tuor; farina de lupini tan,True
-144v,1,17,τω κ(αὶ) μπάσθαι · ἃ ἥνσπεσύραι · ὲ,tw k(aì) mpásẗai : a͑̀ j͑́nspesýrai : è,to ch(e) baste a inspesire.,False
-144v,1,18,σίενο τούται μεσκλάται · εἲνσέμαι ·,síeno toýtai mesklátai : ei͗̀nsémai :,E sieno tute mesclate inseme,False
+144v,1,17,τω κ(αὶ) μπάσθαι · ἃ ἥνσπεσύραι · ὲ,tw k(aì) mpásẗai : a͑̀ j͑́nspesýrai : è,to ch(e) baste a inspesire. E,False
+144v,1,18,σίενο τούται μεσκλάται · εἲνσέμαι ·,síeno toýtai mesklátai : ei͗̀nsémai :,sieno tute mesclate inseme,False
 144v,1,19,ἐμπολιάνω ἀλκούνα κῶσα,e͗mpoliánw a͗lkoýna kw̃sa,e bogliano alcuna cosa,False
 144v,1,20,έσίενο μέσαι κάλδαι · σού,ésíeno mésai káldai : soý,e sieno mese calde su,True
 144v,1,21,πρα λῶ λόκω · ἐ ἤν περζῶ τούτοι κέστοι,pra lw̃ lókw : e͗ j͗́n perzw̃ toýtoi késtoi,pra lo loco. E inperzò tuti q(u)esti,False
@@ -570,8 +570,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 144v,1,31,περφλουητάται κορένται · ντελ μέμ,perfloyjtátai koréntai : ntel mém,perfluitate corente del mem,True
 144v,1,32,πραι ἀλε ἄλτραι · ἐ ποστέμαι φρέ,prai a͗le a͗́ltrai : e͗ postémai fré,bre a le altre. E [perçò in dolori e] posteme fre,True
 144v,2,1,ειδαι · εἰν λό κωμενζαμέντο σοῦν,eidai : ei͗n ló kwmenzaménto soỹn,ide in lo comenzamento sun,False
-144v,2,2,ἀσάει οὔτιλαι · ἐ κονβενιένται · ἐ,a͗sáei oy͗́tilai : e͗ konveniéntai : e͗,"asai utile e conveniente,",False
-144v,2,3,μαϊωρμέντε · σὲ λα πουργατιοῦν ·,maïwrménte : sè la poyrgatioỹn :,e maiormente se la purgatiun,False
+144v,2,2,ἀσάει οὔτιλαι · ἐ κονβενιένται · ἐ,a͗sáei oy͗́tilai : e͗ konveniéntai : e͗,"asai utile e conveniente, e",False
+144v,2,3,μαϊωρμέντε · σὲ λα πουργατιοῦν ·,maïwrménte : sè la poyrgatioỹn :,maiormente se la purgatiun,False
 144v,2,4,σερρὰ φάτα · ντὲ ἀλκούναι · ντελαι μέ,serrà fáta : ntè a͗lkoýnai : ntelai mé,serrà fata de alcune de le me,True
 144v,2,5,δυτζύναι κονβενιένται · ὰλλἂ ματαί,dytzýnai konveniéntai : àlla͗̀ mataí,diçine conveniente alla mate,True
 144v,2,6,ρια φρέηδα · κωσὺ κόμω σοῦν πύλωλαι,ria fréjda : kwsỳ kómw soỹn pýlwlai,"ria freida, così como sun pilole",False
@@ -586,8 +586,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 144v,2,15,καὶ νῶσαι μανιφεστερὰ πίλωλαι,kaì nw̃sai manifesterà pílwlai,[e] che no se manifesterà [in lo loco]. Pilole,False
 144v,2,16,φαίτιδε · μαϊὡραι · (καί) προφετάνω ·,faítide : maïw͑rai : (kaí) profetánw :,fetide maiore (che) profetano,False
 144v,2,17,ἀλὸν ντόλόρε · ντελοι ρωνιῶοι · ὲν ντελ,a͗lòn ntólóre : nteloi rwniw̃oi : èn ntel,a lo dolore de li rogno[n]i e del,False
-144v,2,18,ντόσω ρεσόλυαι · τοῦτα ματαίρια,ntósw resólyai : toỹta mataíria,doso [e] resolve tuta materia freida,False
-144v,2,19,φραίηδα · ὲ βυσκόζα ὲν ντε φάλα κώ,fraíjda : è vyskóza èn nte fála kẃ,e viscosa e de[s]fa la co,True
+144v,2,18,ντόσω ρεσόλυαι · τοῦτα ματαίρια,ntósw resólyai : toỹta mataíria,doso [e] resolve tuta materia,False
+144v,2,19,φραίηδα · ὲ βυσκόζα ὲν ντε φάλα κώ,fraíjda : è vyskóza èn nte fála kẃ,freida e viscosa e de[s]fa la co,True
 144v,2,20,λικα · έ νῶ λασὰ κρεσέρα · ὁ γγαινε,lika : é nw̃ lasà kreséra : o͑ ggaine,"lica, e no lascia crescere o gene",True
 144v,2,21,ράραι · λαὶ ἀποστέμαι φρέηδα · κἄν,rárai : laì a͗postémai fréjda : ka͗́n,rare le aposteme freide q(u)an,True
 144v,2,22,τε σοῦν ντονάται · ἐ ἡν λο κουμενζαμ(έν),te soỹn ntonátai : e͗ j͑n lo koymenzam(én),do sun donate e in lo cumenzam(en),True
@@ -618,15 +618,15 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 145r,1,15,καούλοι · πόλυερ · ντελ πίγρα λὰ,kaoýloi : pólyer : ntel pígra là,"cauli. Polver del pigra, la",False
 145r,1,16,κάλαι · ἔντρα ἀ κέστοι πύλωλαι :·,kálai : e͗́ntra a͗ késtoi pýlwlai ::,"q(u)ale entra a q(u)esti pilole,",False
 145r,1,17,ρέζυπαι · πόλβερ ντὲ ρόζαι ·,rézypai : pólver ntè rózai :,[fase così]. Rezipe polver de rose,False
-145r,1,18,βερμέγλιαι ἔσπέζτε μάσθητζαι · ξύλω,vermégliai e͗́spézte másẗjtzai : xýlw,"vermeglie e speçe mastiçe, xilobalsamo,",False
-145r,1,19,μπαλσάμω καρπῶ μπαλσάμω · τζυνα,mpalsámw karpw̃ mpalsámw : tzyna,"carpobalsamo, çina",True
+145r,1,18,βερμέγλιαι ἔσπέζτε μάσθητζαι · ξύλω,vermégliai e͗́spézte másẗjtzai : xýlw,"vermeglie e speçe mastiçe,",False
+145r,1,19,μπαλσάμω καρπῶ μπαλσάμω · τζυνα,mpalsámw karpw̃ mpalsámw : tzyna,"xilobalsamo, carpobalsamo, çina",True
 145r,1,20,μῶμοι κασιλίνια ἀσάριο ἄννε δράμ,mw̃moi kasilínia a͗sário a͗́nne drám,"momi, casiligna, asario anne dram(e)",False
 145r,1,21,τζύνγγαι · ἀλῶε · τζεικωτρίλαι · δούαι πάρτ,tzýnggai : a͗lw̃e : tzeikwtrílai : doýai párt,çinq(u)e; aloe sicotrile due part(e);,False
 145r,1,22,τοῦται κέσται σίενο · σερυάται · εἲν οὔ,toỹtai késtai síeno : seryátai : ei͗̀n oy͗́,"tute q(u)este sieno [ben pistate e sedazate, poste e] servate in u",True
 145r,1,23,νω βασέλω · ντε βύτρω · τὸρτζίσκει ἀρε,nw vasélw : nte výtrw : tòrtzískei a͗re,no vaselo de vitro. Torçischi [convenienti] a re,True
 145r,1,24,μώβαι · λοι ντολόραι · ντελεμέμπραι · ντε,mẃvai : loi ntolórai : ntelemémprai : nte,move lo dolore de le membre de,False
-145r,1,25,ματαίρια φραίειδα · κορένται ἐ,mataíria fraíeida : koréntai e͗,materia freida corente,False
-145r,1,26,κονπόσθα ἀ ντεφενσάραι · λαὶ α,konpósẗa a͗ ntefensárai : laì a,e conposta [e] a defensare le a,True
+145r,1,25,ματαίρια φραίειδα · κορένται ἐ,mataíria fraíeida : koréntai e͗,materia freida corente e,False
+145r,1,26,κονπόσθα ἀ ντεφενσάραι · λαὶ α,konpósẗa a͗ ntefensárai : laì a,conposta [e] a defensare le a,True
 145r,1,27,ποστέμαι μελακόνιζαι σπετζιὰλ μ(έν),postémai melakónizai spetziàl m(én),posteme mela[n]conise speçialm(en),True
 145r,1,28,ται · λεσέρωφούλαι · έ φάνοσαι · κω,tai : lesérwfoýlai : é fánosai : kw,"te le scrofule, e fanose co",True
 145r,1,29,σύ · ρέτζυπαι διαγρύντιο ·,sý : rétzypai diagrýntio :,sì. Reçipe diagridio,False
@@ -757,8 +757,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 146r,1,25,ἄννε δράμ οὔνα ἐμέζα εσία ντισολοῦτα ·,a͗́nne drám oy͗́na e͗méza esía ntisoloỹta :,anne dram(a) una e meza; e sia disoluta,False
 146r,1,26,κοῦν οὔνζαι σέζε ντὲ σ(έυ)α επιτίμω · ἐ,koỹn oy͗́nzai séze ntè s(éy)a epitímw : e͗,"cun unze sexe de s(en)a, epitimo e",False
 146r,1,27,πωλοιπώδιο · ὲ τούται κέσται μεδιτζύναι,pwloipẃdio : è toýtai késtai meditzýnai,polipodio. E tute q(u)este mediçine,False
-146r,1,28,βακουάνω κόλερα ὲ οὔμωρ ἀδούσθαι,vakoyánw kólera è oy͗́mwr a͗doýsẗai,vacuano colera e umor adusto e,False
-146r,1,29,ὲ φλέμουα · σάλσα · ἐ τούτα ματαίρ,è flémoya : sálsa : e͗ toýta mataír,fleuma salsa e tuta mater,True
+146r,1,28,βακουάνω κόλερα ὲ οὔμωρ ἀδούσθαι,vakoyánw kólera è oy͗́mwr a͗doýsẗai,vacuano colera e umor adusto,False
+146r,1,29,ὲ φλέμουα · σάλσα · ἐ τούτα ματαίρ,è flémoya : sálsa : e͗ toýta mataír,e fleuma salsa e tuta mater,True
 146r,1,30,ρια κ(αί) τρουάτα · εἰν λὸ στομάκω · ὲ σὸνω ·,ria k(aí) troyáta : ei͗n lò stomákw : è sònw :,ia ch’(è) trovata in lo stomaco. E sono,False
 146r,1,31,λεγγέραι · σένζα · νεγούνω · περίκουλο,leggérai : sénza : negoýnw : períkoylo,legere [e] senza neguno periculo,False
 146r,1,32,σε πόνω · ντονάραι εἰν τοῦτω τέμπω αἰ ἤν,se pónw : ntonárai ei͗n toỹtw témpw ai͗ j͗́n,se pono donare in tuto tempo e in,False
@@ -800,8 +800,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 146v,1,3,σω · λα σανία · ὃ ὰπρέσω λὰ πουργα,sw : la sanía : o͑̀ àprésw là poyrga,so la sagnia o apreso la purga,True
 146v,1,4,τιὸν · ἐ εἰνποιάσθρω ματουρατίβω ·,tiòn : e͗ ei͗npoiásẗrw matoyratívw :,tion. E inpiastro maturativo,False
 146v,1,5,ἐ ντελὰ ποστέμα κάλδα ·,e͗ ntelà postéma kálda :,e de la postema calda.,False
-146v,1,6,ρεζηπαι μάλυαι κώται · έ,rezjpai mályai kẃtai : é,Rezipe malve cote,False
-146v,1,7,μωντάται · ἐμπὲν πυγάται · λύμπρα,mwntátai : e͗mpèn pygátai : lýmpra,e mondate e ben pigate libra,False
+146v,1,6,ρεζηπαι μάλυαι κώται · έ,rezjpai mályai kẃtai : é,Rezipe malve cote e,False
+146v,1,7,μωντάται · ἐμπὲν πυγάται · λύμπρα,mwntátai : e͗mpèn pygátai : lýmpra,mondate e ben pigate libra,False
 146v,1,8,μέζα ἐ ασόνζα ντὲ πόρκω · οὒνζαι τρὲ ·,méza e͗ asónza ntè pórkw : oy͗̀nzai trè :,meza; e asonza de porco unze tre,False
 146v,1,9,ὁ μπούτυρο ὲ σίενο πιστάται · τούται ειν,o͑ mpoýtyro è síeno pistátai : toýtai ein,o butiro; e sieno pistate tute in,True
 146v,1,10,σέμαι ἄλτρω · ἀ κέστω μεδεσίμω,sémai a͗́ltrw : a͗ késtw medesímw,seme. Altro a q(u)esto medesimo.,False
@@ -815,8 +815,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 146v,1,18,λαμπράνζα τρὲ ρῶσει · ντὲ ὄυω κώτοι ·,lampránza trè rw̃sei : ntè o͗́yw kẃtoi :,la brasa tre; rosi de ovo coti,False
 146v,1,19,ντὲ σοῦτω λαμπράζα · ὲσιένο μπὲν πι,ntè soỹtw lampráza : èsiéno mpèn pi,de suto la brasa [tre]; e sieno ben pi,True
 146v,1,20,στάτε · ἐσιένω τοῦται εἰνκορπωράται ·,státe : e͗siénw toỹtai ei͗nkorpwrátai :,"state e sieno tute incorporate,",False
-146v,1,21,ὲσύαγαι μύσω γράσω ντὲ πόρκω · ὁ μ,èsýagai mýsw grásw ntè pórkw : o͑ m,e siage miso graso de porco,False
-146v,1,22,πούρω · τάντω κ(αὶ) λα μιτάτε · ντὲ λαι,poýrw : tántw k(aì) la mitáte : ntè lai,"o buro, tanto ch’(è) la mitate de le",False
+146v,1,21,ὲσύαγαι μύσω γράσω ντὲ πόρκω · ὁ μ,èsýagai mýsw grásw ntè pórkw : o͑ m,e siage miso graso de porco o,False
+146v,1,22,πούρω · τάντω κ(αὶ) λα μιτάτε · ντὲ λαι,poýrw : tántw k(aì) la mitáte : ntè lai,"buro, tanto ch’(è) la mitate de le",False
 146v,1,23,άλτραι κῶσαι · εσὶα μέσω κέστω εμπλά,áltrai kw̃sai : esìa mésw késtw emplá,altre cose. E sia meso q(u)esto empla,True
 146v,1,24,σθρω σοῦπρα λὰ ποστέμα εἲν λὰ,sẗrw soỹpra là postéma ei͗̀n là,stro supra la postema [calida] in la,False
 146v,1,25,ὥρα · ντελα ματουρατιὸν,w͑́ra : ntela matoyratiòn,ora de la maturation.,False
@@ -856,8 +856,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 146v,2,26,ρέζηπαι ὅλιω ντελύνω δράμ τρὲ ·,rézjpai o͑́liw ntelýnw drám trè :,Rezipe olio de lino dram(e) tre;,False
 146v,2,27,τζέρα · δράμ μέζα σεμέντζα ντὲ μάλ,tzéra : drám méza seméntza ntè mál,çera dram(a) meza; semenza de mal,True
 146v,2,28,βοι · ἐ ντὲ μάλβαι · ἄννε μέζα έσία,voi : e͗ ntè málvai : a͗́nne méza ésía,vi[sco] e de malve anne [unza] meza; e sia,False
-146v,2,29,τοῦται κέσται <κέσται> κῶσαι · πιστάται · ἐμ,toỹtai késtai <késtai> kw̃sai : pistátai : e͗m,tute q(u)este cose pistate,False
-146v,2,30,πολείτ · ἐν ντὰ ὄλιω ὲ λα τζέρα · ἐ κόλα,poleít : e͗n ntà o͗́liw è la tzéra : e͗ kóla,"e bolit(e) e da olio e la çera, e cola",False
+146v,2,29,τοῦται κέσται <κέσται> κῶσαι · πιστάται · ἐμ,toỹtai késtai <késtai> kw̃sai : pistátai : e͗m,tute q(u)este cose pistate e,False
+146v,2,30,πολείτ · ἐν ντὰ ὄλιω ὲ λα τζέρα · ἐ κόλα,poleít : e͗n ntà o͗́liw è la tzéra : e͗ kóla,"bolit(e) e da olio e la çera, e cola",False
 146v,2,31,περὶ σταμένια · ὲσίανε φάτω · οὐνγγου,perì staménia : èsíane fátw : oy͗nggoy,[tuto q(u)esto] per istamegna. E siane fato ungu,True
 146v,2,32,έντο · εσία οὐντάτω · λὰ ποστέμα κάλ,énto : esía oy͗ntátw : là postéma kál,ento e sia untato la postema cal,True
 146v,2,33,δα : ἄλτρω ὄλιο,da : a͗́ltrw o͗́lio,da. Altro olio,False
@@ -876,8 +876,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 147r,1,13,ραι μπολείτ ἔντρω λὰ καλδάρα · ἔντρω,rai mpoleít e͗́ntrw là kaldára : e͗́ntrw,re> bolir(e) [q(u)esto vaselo cun l’olio] entro [l’acq(u)a boliente de] la caldara entro,False
 147r,1,14,ἀ κουσουματιὸν · ντελ βίνω · μπὲν μπόν,a͗ koysoymatiòn : ntel vínw : mpèn mpón,a cu[n]sumation del vino [segundo] ben bon(a),False
 147r,1,15,ἐξτιματιῶναι · ὲμπόλια πὲρ ὥραι δούαι,e͗xtimatiw̃nai : èmpólia pèr w͑́rai doýai,extimatione e boglia per ore due,False
-147r,1,16,κοντινουὰμέντε · σία λασάτω · κέστω ὄ,kontinoyàménte : sía lasátw : késtw o͗́,continuamente [e] sia lasciato q(u)esto,False
-147r,1,17,λιο · ὰλλὰ σῶα φόρτζια · ἐ ἡνπιάσθρω,lio : àllà sw̃a fórtzia : e͗ j͑npiásẗrw,olio alla soa forzia. E inpiastro,False
+147r,1,16,κοντινουὰμέντε · σία λασάτω · κέστω ὄ,kontinoyàménte : sía lasátw : késtw o͗́,continuamente [e] sia lasciato q(u)esto o,True
+147r,1,17,λιο · ὰλλὰ σῶα φόρτζια · ἐ ἡνπιάσθρω,lio : àllà sw̃a fórtzia : e͗ j͑npiásẗrw,lio alla soa forzia. E inpiastro,False
 147r,1,18,ρεσωλουτίβω · ντὲ οὔμωροι · φρέειδοι,reswloytívw : ntè oy͗́mwroi : fréeidoi,resolutivo de umori freidi,False
 147r,1,19,ἐ ντελαὶ ὰπὸστέμαι φάσαι κωσύ,e͗ ntelaì àpòstémai fásai kwsý,e de le aposteme fase così.,False
 147r,1,20,ρεζυπε · λοὶτάργυροι δράμ,rezype : loìtárgyroi drám,Rezipe litargiri dram(e),False
@@ -1031,8 +1031,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 148r,2,10,ὰλ φόγω · εσίενο κολάται · ὲ κἄντο,àl fógw : esíeno kolátai : è ka͗́nto,al fogo e sieno colate. E q(u)ando,False
 148r,2,11,σεράνο ὰρεφραιδάτε · σία μύσω,seráno àrefraidáte : sía mýsw,"serano arefredate, sia miso",False
 148r,2,12,σοῦπρα · λαὶ ἀποστέμαι κ(αὶ) ματού,soỹpra : laì a͗postémai k(aì) matoý,supra le aposteme ch(e) matu,True
-148r,2,13,ρὰ κέλαι · ἔ μωλύφυκα εἴν μ,rà kélai : e͗́ mwlýfyka ei͗́n m,ra q(u)ele e molifica in br(ev)e.,False
-148r,2,14,πρ(έυ)αι · Κάπλ κύντω ντὲ με,pr(éy)ai : Kápl kýntw ntè me,Cap(itu)l(o) q(u)into: de me,True
+148r,2,13,ρὰ κέλαι · ἔ μωλύφυκα εἴν μ,rà kélai : e͗́ mwlýfyka ei͗́n m,ra q(u)ele e molifica in,False
+148r,2,14,πρ(έυ)αι · Κάπλ κύντω ντὲ με,pr(éy)ai : Kápl kýntw ntè me,br(ev)e. Cap(itu)l(o) q(u)into: de me,True
 148r,2,15,δυτζύναι μωντιφυκατιβαι · κοῦν,dytzýnai mwntifykativai : koỹn,diçine mondificative cun,False
 148r,2,16,μωρδικατιῶναι · ἐν σέζα,mwrdikatiw̃nai : e͗n séza,mordicatione e se[n]za.,False
 148r,2,17,Ιμπλάσθρω μωλυφυκατίβω · ντελαὶ,Implásẗrw mwlyfykatívw : ntelaì,Implastro molificativo de le,False
@@ -1068,15 +1068,15 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 148v,1,20,ρέζυπαι μέλαι · ροζάτω · κο,rézypai mélai : rozátw : ko,Rezipe mele rosato co,True
 148v,1,21,λάτω · λΰβρα μέζα · φαρύνα ντὲ,látw : lÿ́vra méza : farýna ntè,lato livra meza; farina de,False
 148v,1,22,φὲν γρέκω · οὔνζαι δούαι · φαρίνα ·,fèn grékw : oy͗́nzai doýai : farína :,fen greco unze due; farina,False
-148v,1,23,ντὲ ὄρδιο · <φὲν γρέκω · οὔνζαι δούε ·,ntè o͗́rdio : <fèn grékw : oy͗́nzai doýe :,de ordio q(u)ela,False
-148v,1,24,φαρίνα ντὲ ὄρδιο> κέλα κ(αὶ) μπάσθαι ·,farína ntè o͗́rdio> kéla k(aì) mpásẗai :,ch(e) baste,False
+148v,1,23,ντὲ ὄρδιο · <φὲν γρέκω · οὔνζαι δούε ·,ntè o͗́rdio : <fèn grékw : oy͗́nzai doýe :,de ordio,False
+148v,1,24,φαρίνα ντὲ ὄρδιο> κέλα κ(αὶ) μπάσθαι ·,farína ntè o͗́rdio> kéla k(aì) mpásẗai :,q(u)ela ch(e) baste,False
 148v,1,25,ἀ εἰν σπεσίραι ·,a͗ ei͗n spesírai :,a inspesire.,False
 148v,1,26,+ ἄλτρω μωντιφυκα,+ a͗́ltrw mwntifyka,Altro mondifica,True
 148v,1,27,τίβω · ντελὲ οὐλτζέραι ντελοι νὲρβοι,tívw : ntelè oy͗ltzérai nteloi nèrvoi,tivo de le ulçere de li nervi,False
 148v,1,28,ἀντίγει · ὃ νῶ ἀντίγοι · ὁ σωρδύ,a͗ntígei : o͑̀ nw̃ a͗ntígoi : o͑ swrdý,antighi o no antighi o sordi,True
 148v,1,29,τζιαι · ρέζυπαι τρεμεντίνα ·,tziai : rézypai trementína :,zie. Rezipe trementina,False
-148v,1,30,λύβρα μέζα ::· μέλαι ροζάτω κολὰτω ούνζαι κατουωρ · μὺρα οὔνζα οὔνα · φαρίνα ντὲ ὄρδιο : τάντε κ(αὶ) μπάσθα : ἀ,lývra méza ::: mélai rozátw kolàtw oýnzai katoywr : mỳra oy͗́nza oy͗́na : farína ntè o͗́rdio : tánte k(aì) mpásẗa : a͗,livra meza; mele rosato colato unze q(u)atuor; mira unza una; farina de ordio tante ch(e) basta,False
-148v,1,31,εἰν σπεσείραι ·,ei͗n speseírai :,a inspesire;,False
+148v,1,30,λύβρα μέζα ::· μέλαι ροζάτω κολὰτω ούνζαι κατουωρ · μὺρα οὔνζα οὔνα · φαρίνα ντὲ ὄρδιο : τάντε κ(αὶ) μπάσθα : ἀ,lývra méza ::: mélai rozátw kolàtw oýnzai katoywr : mỳra oy͗́nza oy͗́na : farína ntè o͗́rdio : tánte k(aì) mpásẗa : a͗,livra meza; mele rosato colato unze q(u)atuor; mira unza una; farina de ordio tante ch(e) basta a,False
+148v,1,31,εἰν σπεσείραι ·,ei͗n speseírai :,inspesire;,False
 148v,1,32,σία ντισόλτα · λα τραμεντίνα · ὰλ φὸγω · κοῦν,sía ntisólta : la tramentína : àl fògw : koỹn,sia disolta la tramentina al fogo cun,False
 148v,1,33,μέλαι ὰπρεσω · λαντισολουτιοῦν · σία γει,mélai àpresw : lantisoloytioỹn : sía gei,"mele. Apreso la disolutiun, sia gi",True
 148v,1,34,τὰτα · λὰ μὺρα · ὲ σία ειν σπεσὶτα · τοῦτα,tàta : là mỳra : è sía ein spesìta : toỹta,tata la mira e sia inspesita tuta q(ue)sta cun la farina.,False
@@ -1170,14 +1170,14 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 149r,2,28,οὔνζαι οὔνα · ἐσίανο μόλτω μπὲν,oy͗́nzai oy͗́na : e͗síano móltw mpèn,unze una; e siano molto ben,False
 149r,2,29,σεδαζάται · λῶ φλόρεις · αἴρεις · ἐ,sedazátai : lw̃ flóreis : ai͗́reis : e͗,[pistate e] sedazate lo floris eris e,False
 149r,2,30,σία μεσκλάται εἰνσέμαι · ε̃τ έ α,sía mesklátai ei͗nsémai : ẽt é a,sia mesclate inseme. Et è a,True
-149r,2,31,πελάτω · κέστω οὐνγγουέντω · <οὔνγγου,pelátw : késtw oy͗nggoyéntw : <oy͗́nggoy,pelato q(u)esto unguento,False
-149r,2,32,ἔντω> βέρδαι ·:-,e͗́ntw> vérdai ::-,verde.,False
+149r,2,31,πελάτω · κέστω οὐνγγουέντω · <οὔνγγου,pelátw : késtw oy͗nggoyéntw : <oy͗́nggoy,pelato q(u)esto unguen,True
+149r,2,32,ἔντω> βέρδαι ·:-,e͗́ntw> vérdai ::-,to verde.,False
 149v,1,1,ἄλτρω · ά κέστω μαιδεσίμω :,a͗́ltrw : á késtw maidesímw :,Altro a q(u)esto medesimo,False
 149v,1,2,ἐ ρομὰν ἠλ πόβερ ·,e͗ romàn j͗l póver :,"e roman il pover,",False
 149v,1,3,ε̃τ έ κωροσύβω · ε̃τ ὲ μῶντιφυκα,ẽt é kwrosývw : ẽt è mw̃ntifyka,et è corosivo et è mondifica,True
 149v,1,4,τίβω · ντελαι κάρνε μώρται · ἐ ρελ(έυ)α,tívw : ntelai kárne mẃrtai : e͗ rel(éy)a,"tivo de le carne morte, e rel(ev)a",False
-149v,1,5,λαὶ φύστουλαι ντελαι μέμπραι · έ,laì fýstoylai ntelai mémprai : é,le fistule de le membre,False
-149v,1,6,λαὶ μυνυστρατιῶναι · σίαι κέσται ·,laì mynystratiw̃nai : síai késtai :,[et è apelato polvere de afodili] e la ministratione sì è q(u)esta.,False
+149v,1,5,λαὶ φύστουλαι ντελαι μέμπραι · έ,laì fýstoylai ntelai mémprai : é,le fistule de le membre [et è apelato polvere de afodili] e,False
+149v,1,6,λαὶ μυνυστρατιῶναι · σίαι κέσται ·,laì mynystratiw̃nai : síai késtai :,la ministratione sì è q(u)esta.,False
 149v,1,7,ρέζυπαι σούκκω ντὲ ὰφώ,rézypai soýkkw ntè àfẃ,Rezipe succo de afo,True
 149v,1,8,διλοι · λύβρα οὔνα · ὀρπιμέντω,diloi : lývra oy͗́na : o͗rpiméntw,dili livra una; orpimento,False
 149v,1,9,βερμέγλιω οὔνζαι δούαι · πόλβερ,vermégliw oy͗́nzai doýai : pólver,vermeglio unze due; polver,False
@@ -1187,8 +1187,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 149v,1,13,τε · τάντω εἰντρῶ · (καί) λαμετὰται ·,te : tántw ei͗ntrw̃ : (kaí) lametàtai :,te tanto intro (che) la metate,False
 149v,1,14,σία κωνσουμάτω · εσία κολάτω ·,sía kwnsoymátw : esía kolátw :,sia consumata e sia colato.,False
 149v,1,15,έ ἀπρέσω σία μύσαι λαὶ πόλβερ ·,é a͗présw sía mýsai laì pólver :,E apreso sia mise le polver,False
-149v,1,16,ντελ ορπιμέντω · σεδεαζάται · έν,ntel orpiméntw : sedeazátai : én,del orpimento sedeazate,False
-149v,1,17,ντελὰ καούτζει · έ κάντω μετρά,ntelà kaoýtzei : é kántw metrá,e de la calçi. E q(u)ando metra,True
+149v,1,16,ντελ ορπιμέντω · σεδεαζάται · έν,ntel orpiméntw : sedeazátai : én,del orpimento sedeazate e,False
+149v,1,17,ντελὰ καούτζει · έ κάντω μετρά,ntelà kaoýtzei : é kántw metrá,de la calçi. E q(u)ando metra,True
 149v,1,18,ει · λὰ πόλβερ ντὲ κέσται κῶσαι ·,ei : là pólver ntè késtai kw̃sai :,i la polver de q(u)este cose,False
 149v,1,19,ἤν λὸ σούκω μετί ὰ πόκω · ἀ πόκω ·,j͗́n lò soýkw metí à pókw : a͗ pókw :,"in lo suco, meti a poco a poco",False
 149v,1,20,τοῦτα ὥρα · μενάντο κοῦν λασπα,toỹta w͑́ra : menánto koỹn laspa,[e apreso] tuta ora menando cun la spa,True
@@ -1302,8 +1302,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 150v,1,3,γγένερα κάρναι · ἐ ρεμῶβαι · λέ,ggénera kárnai : e͗ remw̃vai : lé,genera carne e remove le,False
 150v,1,4,σορδύτζιαι · ντελεμέμπραι · ντὲ λὲ πι,sordýtziai : ntelemémprai : ntè lè pi,"sordizie de le membre, de le pi",True
 150v,1,5,ἄγαι · ὲν ντὲ οὐλτζέραι : σένζα νεγού,a͗́gai : èn ntè oy͗ltzérai : sénza negoý,aghe e de ulçere senza negu,True
-150v,1,6,να · λεσιῶναι · ἐ μωντικατιῶναι · ἐ,na : lesiw̃nai : e͗ mwntikatiw̃nai : e͗,"na lesione e mo[r]dicatione,",False
-150v,1,7,φαὺενίραι · μπόνα ντιγγεστιῶναι ·,faỳenírai : mpóna ntiggestiw̃nai :,e fa venire bona digestione.,False
+150v,1,6,να · λεσιῶναι · ἐ μωντικατιῶναι · ἐ,na : lesiw̃nai : e͗ mwntikatiw̃nai : e͗,"na lesione e mo[r]dicatione, e",False
+150v,1,7,φαὺενίραι · μπόνα ντιγγεστιῶναι ·,faỳenírai : mpóna ntiggestiw̃nai :,fa venire bona digestione.,False
 150v,1,8,ὲ κομπόνεσαι κοῦν λε ἄλτρ πόλβεραι ·,è kompónesai koỹn le a͗́ltr pólverai :,E componese cun le altr(e) polvere,False
 150v,1,9,κωσύ ·: ρέζυπαι πολύερ κρυ,kwsý :: rézypai polýer kry,così. Rezipe polver cri,True
 150v,1,10,μπελάτα · ντὲ κέστα σοῦπρα δίτα ·,mpeláta : ntè késta soỹpra díta :,belata de q(u)esta supradita,False
@@ -1322,8 +1322,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 150v,1,23,ζα πόλβερ σοῦπρα δείτα · οὔνζε,za pólver soỹpra deíta : oy͗́nze,za; polver [de erba] supradita unze,False
 150v,1,24,κάτρου · σία μεσκλάται · εἰνσέμαι,kátroy : sía mesklátai : ei͗nsémai,q(u)atru; sia mesclate inseme.,False
 150v,1,25,ὲ κεστά πόλυερ · έ αγγενεράραι ·,è kestá pólyer : é aggenerárai :,E q(u)esta polver è a generare,False
-150v,1,26,κάρναι · ἐ <ντὲ συ · βὰ> · λεσανΐε · ἐ ντὲ,kárnai : e͗ <ntè sy : và> : lesanḯe : e͗ ntè,carne e le sanie e desica,False
-150v,1,27,σοὶ κὰ ὤνοι · σοῦπερφλουητάτ ἐ,soì kà w͗́noi : soỹperfloyjtát e͗,ogni superfluitat(e),False
+150v,1,26,κάρναι · ἐ <ντὲ συ · βὰ> · λεσανΐε · ἐ ντὲ,kárnai : e͗ <ntè sy : và> : lesanḯe : e͗ ntè,carne e le sanie e,False
+150v,1,27,σοὶ κὰ ὤνοι · σοῦπερφλουητάτ ἐ,soì kà w͗́noi : soỹperfloyjtát e͗,desica ogni superfluitat(e),False
 150v,1,28,σορδίτιαι · ντὲ λὲ πϊάγαι · ὲ λαὶ,sordítiai : ntè lè pïágai : è laì,e sorditie de le piaghe e le,False
 150v,1,29,βουλτζέραι · μωντίφικα · ἐν ντόνα,voyltzérai : mwntífika : e͗n ntóna,vulçere mondifica. E dona,False
 150v,1,30,μπόνω ὀνντόραι · ἀλῶ λόκω · ἐ,mpónw o͗nntórai : a͗lw̃ lókw : e͗,bono odore a lo loco e,False
@@ -1428,8 +1428,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 151v,1,1,ζάτα · μενάντω σέμπερ κοῦν λὰ σ,záta : menántw sémper koỹn là s,zata menando semper cun la s,True
 151v,1,2,πατούλα · φάτα λὰ εἰνκορπωτι,patoýla : fáta là ei͗nkorpwti,patula. Fata la incorpo[ra]ti,True
 151v,1,3,ὸν · ἐ ὴν λα φύναι σία μέσα · τού,òn : e͗ j̀n la fýnai sía mésa : toý,on e in la fine sia mese tu,True
-151v,1,4,ται κέσται κῶσαι · σοῦπρα δείται · έ,tai késtai kw̃sai : soỹpra deítai : é,te q(u)este cose supradite,False
-151v,1,5,δώει μπιάνγγοι ντέ ὄβω · ε̃τ ὲ ἀ,dẃei mpiánggoi nté o͗́vw : ẽt è a͗,"e [incorporate cun] doi bianghi de ovo, et è a",True
+151v,1,4,ται κέσται κῶσαι · σοῦπρα δείται · έ,tai késtai kw̃sai : soỹpra deítai : é,te q(u)este cose supradite e,False
+151v,1,5,δώει μπιάνγγοι ντέ ὄβω · ε̃τ ὲ ἀ,dẃei mpiánggoi nté o͗́vw : ẽt è a͗,"[incorporate cun] doi bianghi de ovo, et è a",True
 151v,1,6,πελάτω οὐνγγουέντω · ντε τζερούσα ·,pelátw oy͗nggoyéntw : nte tzeroýsa :,pelato unguento de çerusa.,False
 151v,1,7,ἄλτρω · ἀ κέστω,a͗́ltrw : a͗ késtw,Altro a q(u)esto,False
 151v,1,8,μεδέσμω ·,medésmw :,medesmo.,False
@@ -1447,16 +1447,16 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 151v,1,20,ἐ εἰν περζῶ κέστω κονσώλιδα · λαὶ,e͗ ei͗n perzw̃ késtw konsẃlida : laì,E inperzò q(u)esto consolida le,False
 151v,1,21,βουλτζέραι · ἀντίγαι · ὲ νῶ ἀντίγαι ·,voyltzérai : a͗ntígai : è nw̃ a͗ntígai :,"vulçere antighe e no antighe,",False
 151v,1,22,περτζῶ κ(αὶ) σίενω · μπὲν μωντιφυκάτε ·,pertzw̃ k(aì) síenw : mpèn mwntifykáte :,"perçoch(é) sieno ben mondificate,",False
-151v,1,23,ε̃τ ὲ ὰπελάτω · οὔνγγουνἔντω · ντέ,ẽt è àpelátw : oy͗́nggoyne͗́ntw : nté,et è apelato unguento de mumia.,False
-151v,1,24,μοῦμια · πόλβερ κονσωλιδατί,moỹmia : pólver konswlidatí,Polver consolidati,True
+151v,1,23,ε̃τ ὲ ὰπελάτω · οὔνγγουνἔντω · ντέ,ẽt è àpelátw : oy͗́nggoyne͗́ntw : nté,et è apelato unguento de,False
+151v,1,24,μοῦμια · πόλβερ κονσωλιδατί,moỹmia : pólver konswlidatí,mumia. Polver consolidati,True
 151v,1,25,βα ·: ρέζυπαι ἀλόε · μπά,va :: rézypai a͗lóe : mpá,"va. Rezipe aloe, ba",True
 151v,1,26,λὰ οὔσθραι · κατίμιε ὰργέντι μπέν,là oy͗́sẗrai : katímie àrgénti mpén,"laustre, cathimie argenti ben",False
 151v,1,27,πιστάτα · λὰ κάλαι · αἴ σοῦπερ φλουη,pistáta : là kálai : ai͗́ soỹper floyj,"pistata, la q(u)ale è superflui",True
 151v,1,28,τάται · ντελαὶ τζείρκουνφερέντιαι ·,tátai : ntelaì tzeírkoynferéntiai :,tate de le çircunferentie,False
 151v,1,29,ντελῶ λόκω · ἥν λὸ κάλαι λόκω · λὸ άρ,ntelw̃ lókw : j͑́n lò kálai lókw : lò ár,de lo loco in lo q(u)ale loco lo ar,True
 151v,1,30,γέντω · σὲ πουρίφυκα · ὅ σέ αφύνα,géntw : sè poyrífyka : o͑́ sé afýna,gento se purifica o se afina;,False
-151v,1,31,καλτζετούμενον τζῶαι · ρἅμω · ὅ,kaltzetoýmenon tzw̃ai : ra͑́mw : o͑́,calçetumemon çoè ramo,False
-151v,1,32,αμπατετούρα · ντεράμω μπρου,ampatetoýra : nterámw mproy,o abatetura de ramo bru,True
+151v,1,31,καλτζετούμενον τζῶαι · ρἅμω · ὅ,kaltzetoýmenon tzw̃ai : ra͑́mw : o͑́,calçetumemon çoè ramo o,False
+151v,1,32,αμπατετούρα · ντεράμω μπρου,ampatetoýra : nterámw mproy,abatetura de ramo bru,True
 151v,1,33,ζάτω · μπὲν πιστάτω · ὲ λαυάτω · ἀν,zátw : mpèn pistátw : è layátw : a͗n,zato ben pistato e lavato an,True
 151v,2,1,γγουὰλ μέντ · ἐ ντὲ κέστα πόλβερ ·,ggoyàl mént : e͗ ntè késta pólver :,gualment(e). E de q(u)esta polver,False
 151v,2,2,σία λὰ πιάγα · πουλγαριζάτα,sía là piága : poylgarizáta,sia la piaga pulvarizata.,False
@@ -1473,8 +1473,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 151v,2,13,κονσωλυδατίβα · ἐ κωνσερβατίβα,konswlydatíva : e͗ kwnservatíva,consolidativa e conservativa,False
 151v,2,14,ντὲ λὰ κωζητούρα · ντέ λέ πιάγαι · ε̃τ,ntè là kwzjtoýra : nté lé piágai : ẽt,de la cositura de le piaghe et,False
 151v,2,15,ὲ κέστα : ρεζυπαι · σάνγγοε ·,è késta : rezypai : sánggoe :,[la mistione de la q(u)ale] è q(u)esta. Rezipe sangoe,False
-151v,2,16,ντε δραγοῦν δράγαντι · γόμα · ἀ,nte dragoỹn dráganti : góma : a͗,"de dragun, draganti, goma",False
-151v,2,17,ράμπικα · μάστιτζοι · ἄννε · οὔνζαι ·,rámpika : mástitzoi : a͗́nne : oy͗́nzai :,"arabica, mastiçi anne unze",False
+151v,2,16,ντε δραγοῦν δράγαντι · γόμα · ἀ,nte dragoỹn dráganti : góma : a͗,"de dragun, draganti, goma a",True
+151v,2,17,ράμπικα · μάστιτζοι · ἄννε · οὔνζαι ·,rámpika : mástitzoi : a͗́nne : oy͗́nzai :,"rabica, mastiçi anne unze",False
 151v,2,18,μέζα εσίενο μπὲν πιστάτ · έ σεδαζάτα,méza esíeno mpèn pistát : é sedazáta,meza; e sieno ben pistat(e) e sedazate.,False
 151v,2,19,ρετζυπαι · λύνγγοα · μποβίνα,retzypai : lýnggoa : mpovína,[Altro]. Reçipe lingoa bovina,False
 151v,2,20,κ(αὶ) σία σεκάτα άλ σόλε · ὅ άλ φόκω ·,k(aì) sía sekáta ál sóle : o͑́ ál fókw :,ch(e) sia secata al sole o al foco,False
@@ -1490,8 +1490,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 151v,2,30,κονσωλυδατιβα,konswlydativa,consolidativa.,False
 151v,2,31,ρέζυπαι · σκόρτζαι ντεμέλαι γρα,rézypai : skórtzai ntemélai gra,Rezipe scorze de mele gra,True
 151v,2,32,νάται · μπαλαούστϊαι · λὰ πόλβερ ·,nátai : mpalaoýstïai : là pólver :,"nate, balaustie, la polver",False
-151v,2,33,κ(αὶ) ἔσεν ντέ φόρα · ντελῶ λένιο · κ(αὶ) αἴ ·,k(aì) e͗́sen nté fóra : ntelw̃ lénio : k(aì) ai͗́ :,ch(e) esce de fora de lo legno [março] ch(e),False
-152r,1,1,ἀπελάτω · καρώλους · ἄννε οὔν,a͗pelátw : karẃloys : a͗́nne oy͗́n,è apelato carolus anne un,True
+151v,2,33,κ(αὶ) ἔσεν ντέ φόρα · ντελῶ λένιο · κ(αὶ) αἴ ·,k(aì) e͗́sen nté fóra : ntelw̃ lénio : k(aì) ai͗́ :,ch(e) esce de fora de lo legno [março] ch(e) è,False
+152r,1,1,ἀπελάτω · καρώλους · ἄννε οὔν,a͗pelátw : karẃloys : a͗́nne oy͗́n,apelato carolus anne un,True
 152r,1,2,ζαι μέζα σίενο πολβέρεις ἀτὲ · ἐ σε,zai méza síeno polvéreis a͗tè : e͗ se,ze meza; sieno polverisate e se,True
 152r,1,3,δαζάται · κέσται πόλβερ κωνσόλυδα,dazátai : késtai pólver kwnsólyda,dazate. Q(u)este polver consolida,False
 152r,1,4,λαὶ πιάγαι κὸν σόν ειν λόγω · οὔμειδο,laì piágai kòn són ein lógw : oy͗́meido,le piaghe co son in logo umido,False
@@ -1574,8 +1574,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 152v,1,19,μέντε · κἄντο νῶσαι τρόβαι · λὰ νατουρά,ménte : ka͗́nto nw̃sai tróvai : là natoyrá,q(u)ando no se trove la natura,True
 152v,1,20,λαι · αἰ μέτεσαι ἤν λὸ λόκω · ντὲ κέλω ·,lai : ai͗ métesai j͗́n lò lókw : ntè kélw :,"le, e metese in lo loco de q(u)elo.",False
 152v,1,21,ρέτζιπαι άνάκαρδει · οὔνζαι ·,rétzipai ánákardei : oy͗́nzai :,Reçipe anacardi unze,False
-152v,1,22,δούαι · ἐσίενο πιστάτ · μόλτω μπέναι · έ,doýai : e͗síeno pistát : móltw mpénai : é,due; e sieno pistat(i) molto bene,False
-152v,1,23,σίενο μεσκλάται · κοῦν τρὲ οὔνζαι ντὲμέλε ·,síeno mesklátai : koỹn trè oy͗́nzai ntèméle :,e sieno mesclate cun tre unze de mele,False
+152v,1,22,δούαι · ἐσίενο πιστάτ · μόλτω μπέναι · έ,doýai : e͗síeno pistát : móltw mpénai : é,due; e sieno pistat(i) molto bene e,False
+152v,1,23,σίενο μεσκλάται · κοῦν τρὲ οὔνζαι ντὲμέλε ·,síeno mesklátai : koỹn trè oy͗́nzai ntèméle :,sieno mesclate cun tre unze de mele,False
 152v,1,24,ὅ κουν τρὲ οὔνζαι ντὲ βίνω ἂγρω φόρτ ·,o͑́ koyn trè oy͗́nzai ntè vínw a͗̀grw fórt :,o cun tre unze de vino agro fort(e).,False
 152v,1,25,εσίενο μέσε · τοῦταὶ εὶνσέμαι · ἣν λα κα,esíeno mése : toỹtaì eìnsémai : j͑̀n la ka,E sieno mese tute inseme in la ca,True
 152v,1,26,τζόλα · ὰλ φόκω · ὲσίενο λὰσάται ·,tzóla : àl fókw : èsíeno làsátai :,"çola al foco, e sieno lasciate",False
@@ -1594,8 +1594,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 154r,2,25,γρω · φόρτε · ὲ ὰπρέσω σίε · ὰλκούνα,grw : fórte : è àprésw síe : àlkoýna,gro forte e apreso sie [fregato] alcuna,False
 154r,2,26,κῶσα · ντὲ άγλιο · ἐν ντὲ ζεπόλαι · ἐ κέστω,kw̃sa : ntè áglio : e͗n ntè zepólai : e͗ késtw,cosa de aglio e de zepole [tagliate]. E q(u)esto,False
 154r,2,27,φάτω · σία μέσω · σοῦπρα λῶ λόκω,fátw : sía mésw : soỹpra lw̃ lókw,"fato, sia meso supra lo loco",False
-154r,2,28,λὸ ὰλούμε · ἀμανέρα · ντὲ καστάνια,lò àloýme : a͗manéra : ntè kastánia,lo alume [de feçia] a manera de castagna,False
-154r,2,29,ἄλτρω βουλτζερατίβω ·,a͗́ltrw voyltzeratívw :,[e sia ben fermato supra lo loco che vorai vulçerare]. Altro vulçerativo,False
+154r,2,28,λὸ ὰλούμε · ἀμανέρα · ντὲ καστάνια,lò àloýme : a͗manéra : ntè kastánia,lo alume [de feçia] a manera de castagna [e sia ben fermato supra lo loco che vorai vulçerare].,False
+154r,2,29,ἄλτρω βουλτζερατίβω ·,a͗́ltrw voyltzeratívw :,Altro vulçerativo,False
 154r,2,30,κὰουτερειζατίβω ·,kàoytereizatívw :,[e] cauterizativo.,False
 154r,2,31,ρετζυπαι · πόλυερ · ντε κάλτζε υίνα ·,retzypai : pólyer : nte káltze yína :,Reçipe polver de calçe viva,False
 154r,2,32,οὔνζε δόε · σὰ πόνε · οὔνζαι κάτουωρ ·,oy͗́nze dóe : sà póne : oy͗́nzai kátoywr :,unze doe; sapone unze q(u)atuor;,False
@@ -1618,8 +1618,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 154v,1,17,κάλαι βοράει βουλτζεράρε · ὅ καοὑ,kálai voráei voyltzeráre : o͑́ kaoy͑,q(u)ale vorai vulçerare o cau,True
 154v,1,18,τεριζάραι · τάντο κ(αί) πρέντα τοῦτω,terizárai : tánto k(aí) prénta toỹtw,terizare tanto ch(e) prenda tuto,False
 154v,1,19,λῶ λόκω · λὸ κάλαι · εὶντέντι · ά βουλ,lw̃ lókw : lò kálai : eìnténti : á voyl,lo loco lo q(u)ale intendi a vul,True
-154v,1,20,τζεράρε · ἄλτρω,tzeráre : a͗́ltrw,çerare. Altro a q(u)esto,False
-154v,1,21,ἀ κέστω μεδεσίμω · λεβάτω · λὸ κα,a͗ késtw medesímw : levátw : lò ka,"medesimo. [Reçipe cantarides], levato lo ca",True
+154v,1,20,τζεράρε · ἄλτρω,tzeráre : a͗́ltrw,çerare. Altro,False
+154v,1,21,ἀ κέστω μεδεσίμω · λεβάτω · λὸ κα,a͗ késtw medesímw : levátw : lò ka,"a q(u)esto medesimo. [Reçipe cantarides], levato lo ca",True
 154v,1,22,πω · ὲ λὲ ἀλὲ δράμ οὔνω · φορμέντω,pw : è lè a͗lè drám oy͗́nw : forméntw,"po e le ale, dram(a) uno; formento",False
 154v,1,23,μασθικάτω · οὔνζε δούαι · σίενο μεσ,masẗikátw : oy͗́nze doýai : síeno mes,masticato unze due; sieno mes,True
 154v,1,24,σκλάται · ἠνσέμαι έ σία προτζεδούτω ·,sklátai : j͗nsémai é sía protzedoýtw :,clate inseme e sia proçeduto,False
@@ -1807,13 +1807,13 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 156r,1,15,έ ἀπραίνουω ἀλλὰ τρακτιὸν ντελοι ν,é a͗praínoyw a͗llà traktiòn nteloi n,e aprenno alla traction de li nn,True
 156r,1,16,νέρβοι · λὰ ντὲκοκτιόν :,nérvoi : là ntèkoktión :,ervi. La decoction,False
 156r,1,17,ντὲ κέλω · σία μπέντα · ὃ ἤνπλαστρά,ntè kélw : sía mpénta : o͑̀ j͗́nplastrá,de q(u)elo sia be[vu]ta o inplastra,True
-156r,1,18,τα · ὲ λὸ σούκω · ντὲ κέλα · πὲρφέτα · ἀ,ta : è lò soýkw : ntè kéla : pèrféta : a͗,"ta, e lo suco de q(u)ela profeta",False
-156r,1,19,λαγρὸνσέτζα ντὲ λὰ κόρνεα · έ άλ,lagrònsétza ntè là kórnea : é ál,a la groseza de la cornea e al,False
+156r,1,18,τα · ὲ λὸ σούκω · ντὲ κέλα · πὲρφέτα · ἀ,ta : è lò soýkw : ntè kéla : pèrféta : a͗,"ta, e lo suco de q(u)ela profeta a",False
+156r,1,19,λαγρὸνσέτζα ντὲ λὰ κόρνεα · έ άλ,lagrònsétza ntè là kórnea : é ál,la groseza de la cornea e al,False
 156r,1,20,μπιάνγκω · ντὲ λόγιω ·:,mpiángkw : ntè lógiw ::,biango de l’ogio.,False
 156r,1,21,ἀτραμέντο ὲ κάλδω · εσέκω μόλτω,a͗traménto è káldw : esékw móltw,"Atramento è caldo e seco, molto",False
 156r,1,22,στείτικο · ὲ φάσαι λε τζύνεραι · ντὲ κέλω ·,steítiko : è fásai le tzýnerai : ntè kélw :,"stitico, e fase le çinere de q(u)elo",False
-156r,1,23,ὰλλὰ φύστουλαι ἐ ντὲστρούαι κέλαι · ἔ,àllà fýstoylai e͗ ntèstroýai kélai : e͗́,alle fistule e destrue q(u)ele.,False
-156r,1,24,περφέτα · ά λαυαμέντο · ντὲ κέλαι ·,perféta : á layaménto : ntè kélai :,E profeta a lavamento de q(u)ele,False
+156r,1,23,ὰλλὰ φύστουλαι ἐ ντὲστρούαι κέλαι · ἔ,àllà fýstoylai e͗ ntèstroýai kélai : e͗́,alle fistule e destrue q(u)ele. E,False
+156r,1,24,περφέτα · ά λαυαμέντο · ντὲ κέλαι ·,perféta : á layaménto : ntè kélai :,profeta a lavamento de q(u)ele,False
 156r,1,25,κοῦν ἄκκα · ἐ ὴν λασκάμπια · ἐ εἴν,koỹn a͗́kka : e͗ j̀n laskámpia : e͗ ei͗́n,cun acq(u)a e in la scabia e in,False
 156r,1,26,λαρούνια · ντὲλ νάζω · ἐν ντὲλ φρώντε ·,laroýnia : ntèl názw : e͗n ntèl frẃnte :,la rugna del naso e del fronte,False
 156r,1,27,ἐν ντελ βίζω ·,e͗n ntel vízw :,e del viso.,False
@@ -1859,8 +1859,8 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 156v,1,3,ἐ μωντιφικα μπέναι · λαὶ φορδύτιαι,e͗ mwntifika mpénai : laì fordýtiai,e mondifica bene le sorditie,False
 156v,1,4,ντὲ κέλαι · σένζα ἀφάνο ἐσε σερὰ μέ,ntè kélai : sénza a͗fáno e͗se serà mé,de q(u)ele senza afano. E se serà me,True
 156v,1,5,σα · σοῦπρα · λαὶ ἀποστέμαι φραίει,sa : soỹpra : laì a͗postémai fraíei,sa supra le aposteme frei,True
-156v,1,6,δαι · περ σώα · ὄπερα · ρεσόλβαι · αί,dai : per sẃa : o͗́pera : resólvai : aí,de per soa opera [o con altro] resolve,False
-156v,1,7,ματούρα · ἐ σίαι ἢν πλασθράτω · σοῦ,matoýra : e͗ síai j͗̀n plasẗrátw : soỹ,e matura. E si è inplastrato su,True
+156v,1,6,δαι · περ σώα · ὄπερα · ρεσόλβαι · αί,dai : per sẃa : o͗́pera : resólvai : aí,de per soa opera [o con altro] resolve e,False
+156v,1,7,ματούρα · ἐ σίαι ἢν πλασθράτω · σοῦ,matoýra : e͗ síai j͗̀n plasẗrátw : soỹ,matura. E si è inplastrato su,True
 156v,1,8,πρα λαὶ πετιγγύναι λὲν ντεσφὰ :,pra laì petiggýnai lèn ntesfà :,pra le petigine le desfa.,False
 156v,1,9,ἀτζετόζα ἕ φρέηδα · ἐ σέκα · αὶ φά,a͗tzetóza e͑́ fréjda : e͗ séka : aì fá,Açetosa è freida e seca e fa,True
 156v,1,10,σαι ὲν πλάσθρω σῶπρα λαὶ σκρωφού,sai èn plásẗrw sw̃pra laì skrwfoý,se enplastro [de q(u)ela] sopra le scrofu,True
@@ -1901,16 +1901,16 @@ carta,colonna,riga,greco,traslitterazione,interpretativa,parola_spezzata_a_fine_
 156v,2,13,ἄμιδο ἔ φρεήδω ὲ σέκω · ἐσίε μέσω κοῦν,a͗́mido e͗́ frej́dw è sékw : e͗síe mésw koỹn,"Amido è freido e seco, e si è meso cun",False
 156v,2,14,ζαφράνω <ε̃τ ὲ μέσω> σοῦπρα · λὸ πα,zafránw <ẽt è mésw> soỹpra : lò pa,zafrano supra lo pa,True
 156v,2,15,νούω · ντελ βίζω · ντὲλ φὰ κέλω · ὲ κωνσό,noýw : ntel vízw : ntèl fà kélw : è kwnsó,nno del viso desfa q(u)elo e conso,True
-156v,2,16,λυδα · λ(ε υ)ουλτζέραι · ὲσάνα κέλα :,lyda : l(e y)oyltzérai : èsána kéla :,lida l(e v)ulçere e sana q(u)ele. Aranea,False
-156v,2,17,άράνεα τέλα στρένζαι ·,áránea téla strénzai :,tela strenze,False
+156v,2,16,λυδα · λ(ε υ)ουλτζέραι · ὲσάνα κέλα :,lyda : l(e y)oyltzérai : èsána kéla :,lida l(e v)ulçere e sana q(u)ele.,False
+156v,2,17,άράνεα τέλα στρένζαι ·,áránea téla strénzai :,Aranea tela strenze,False
 156v,2,18,λὸ φλούζω · ντελὸ σάνγγαι · έν ντ(ευ)έτα,lò floýzw : ntelò sánggai : én nt(ey)éta,lo fluso de lo sang(u)e ed (ev)eta,False
 156v,2,19,κ(αὶ) νῶσαι άπὸστέμα ·,k(aì) nw̃sai ápòstéma :,ch(e) [la piaga] no se apostema.,False
 156v,2,20,ἀλόε κάλδω έ σέκω · κονσόλιδα · λαί,a͗lóe káldw é sékw : konsólida : laí,"Aloe [è] caldo e seco, consolida le",False
 156v,2,21,παναρὶζαι · βουλτζεράται · αἰ εἲνπλα,panarìzai : voyltzerátai : ai͗ ei͗̀npla,"panarize vulçerate, e inpla",True
 156v,2,22,σθράτε κοῦν μέλαι · ντες φὰ λοι σενοι,sẗráte koỹn mélai : ntes fà loi senoi,strate cun mele desfa li segn,True
 156v,2,23,άει · ντελοὶ πὲρκουσιῶναι ἐσίαι μέσαι,áei : nteloì pèrkoysiw̃nai e͗síai mésai,ai de la percusione. E si è meso,False
-156v,2,24,κοῦν βύνω σοῦπρα λοι καπέλοι · κ(αὶ) κά,koỹn výnw soỹpra loi kapéloi : k(aì) ká,cun vino supra li capeli ch(e),False
-156v,2,25,δενο · βέδα · κ(αὶ) νῶ κάδενο πρὸφέτα ·,deno : véda : k(aì) nw̃ kádeno pròféta :,"cadeno, veda ch(e) no cadeno [e] profeta",False
+156v,2,24,κοῦν βύνω σοῦπρα λοι καπέλοι · κ(αὶ) κά,koỹn výnw soỹpra loi kapéloi : k(aì) ká,cun vino supra li capeli ch(e) ca,True
+156v,2,25,δενο · βέδα · κ(αὶ) νῶ κάδενο πρὸφέτα ·,deno : véda : k(aì) nw̃ kádeno pròféta :,"deno, veda ch(e) no cadeno [e] profeta",False
 156v,2,26,ὰλαὶ ἀπὸστέμαι ντελ κούλω · ντελοι,àlaì a͗pòstémai ntel koýlw : nteloi,"a le aposteme del culo, de li",False
 156v,2,27,κωγλοιῶνοι · έ ἀλὰ τρακτιὸν · ντελοί,kwgloiw̃noi : é a͗là traktiòn : nteloí,coglioni e a [le aposteme e a] l’atraction de li,False
 156v,2,28,λατζέρτοι · λοι κάλοι σόνο · ὰ κάσκα,latzértoi : loi káloi sóno : à káska,"laçerti, li q(u)ali sono a cascaduna",False

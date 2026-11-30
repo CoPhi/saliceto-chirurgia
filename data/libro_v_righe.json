@@ -5,7 +5,7 @@
   "riga": 3,
   "greco": "Κάπλ πρίμω · ντὲ μενατιῶναι · αἰ",
   "traslitterazione": "Kápl prímw : ntè menatiw̃nai : ai͗",
-  "interpretativa": "Cap(itu)l(o) primo: de menatione",
+  "interpretativa": "Cap(itu)l(o) primo: de menatione e",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -14,7 +14,7 @@
   "riga": 4,
   "greco": "οὔτειλοι · αί νετζεσάριοι · ἀ κα",
   "traslitterazione": "oy͗́teiloi : aí netzesárioi : a͗ ka",
-  "interpretativa": "e utili e neçesarii a ca",
+  "interpretativa": "utili e neçesarii a ca",
   "parola_spezzata_a_fine_rigo": true
  },
  {
@@ -869,7 +869,7 @@
   "riga": 5,
   "greco": "κέλα ματέρια · κουρατιὸν · ἐ ὴν",
   "traslitterazione": "kéla matéria : koyratiòn : e͗ j̀n",
-  "interpretativa": "q(u)ela materia [de] curation [per lo contrario per via de remotione]. E inperçoché",
+  "interpretativa": "q(u)ela materia [de] curation [per lo contrario per via de remotione]. E",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -878,7 +878,7 @@
   "riga": 6,
   "greco": "περτζῶ καὶ πρέντια ντὲ ἀλκούνα",
   "traslitterazione": "pertzw̃ kaì préntia ntè a͗lkoýna",
-  "interpretativa": "pre[se]ntia de alcuna",
+  "interpretativa": "inperçoché pre[se]ntia de alcuna",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -1400,7 +1400,7 @@
   "riga": 32,
   "greco": "τούτω τέμπω πόνω έσερ φάται · έ",
   "traslitterazione": "toýtw témpw pónw éser fátai : é",
-  "interpretativa": "tuto tempo pono eser fate.",
+  "interpretativa": "tuto tempo pono eser fate. E",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -1409,7 +1409,7 @@
   "riga": 1,
   "greco": "ἀπάραι λα μπονητάτε · σώα · τζὰ",
   "traslitterazione": "a͗párai la mponjtáte : sẃa : tzà",
-  "interpretativa": "E apare [bene per] la bonitate soa çà",
+  "interpretativa": "apare [bene per] la bonitate soa çà",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -2912,7 +2912,7 @@
   "riga": 9,
   "greco": "τζω · κωσὺ κόμω σερὰ λο λυνόγιο · ὅ",
   "traslitterazione": "tzw : kwsỳ kómw serà lo lynógio : o͑́",
-  "interpretativa": "so, così como serà lo ginogio",
+  "interpretativa": "so, così como serà lo ginogio o",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -2921,7 +2921,7 @@
   "riga": 10,
   "greco": "λα σκείνα · νῶ σία φοράτα · λὰσπὲ",
   "traslitterazione": "la skeína : nw̃ sía foráta : làspè",
-  "interpretativa": "o [lo gomito o] la schina, no sia forata la spe",
+  "interpretativa": "[lo gomito o] la schina, no sia forata la spe",
   "parola_spezzata_a_fine_rigo": true
  },
  {
@@ -3119,7 +3119,7 @@
   "riga": 32,
   "greco": "τιὸν ντὲ κέστα ἤν λὸ τζερβέλω · ὅ <άν>",
   "traslitterazione": "tiòn ntè késta j͗́n lò tzervélw : o͑́ <án>",
-  "interpretativa": "tion de q(u)esta in lo çervelo",
+  "interpretativa": "tion de q(u)esta in lo çervelo o",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -3128,7 +3128,7 @@
   "riga": 1,
   "greco": "ἀ ντολόρε · ντελοι ντέντοι · ἐ ντελοι λώκοι ·",
   "traslitterazione": "a͗ ntolóre : nteloi nténtoi : e͗ nteloi lẃkoi :",
-  "interpretativa": "o a dolore de li denti e de li lochi,",
+  "interpretativa": "a dolore de li denti e de li lochi,",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -3560,7 +3560,7 @@
   "riga": 17,
   "greco": "κο · σε φάνω κὰουτέριοι ντελ στρομεντω",
   "traslitterazione": "ko : se fánw kàoytérioi ntel stromentw",
-  "interpretativa": "co, se fano cauterii del stromento [clavale] el q(u)ale è",
+  "interpretativa": "co, se fano cauterii del stromento [clavale]",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -3569,7 +3569,7 @@
   "riga": 18,
   "greco": "έλ κάλαι ὲ · ἠν πρεμοῦτο · εἰν μέζω <ντελ",
   "traslitterazione": "él kálai è : j͗n premoỹto : ei͗n mézw <ntel",
-  "interpretativa": "inpremuto in mezo [modo] e",
+  "interpretativa": "el q(u)ale è inpremuto in mezo [modo] e",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -4109,7 +4109,7 @@
   "riga": 14,
   "greco": "ζω · ντέλ σάνγγε · ντὲ λε ἀρταρίαι · ἐν",
   "traslitterazione": "zw : ntél sángge : ntè le a͗rtaríai : e͗n",
-  "interpretativa": "so del sang(u)e de le artarie",
+  "interpretativa": "so del sang(u)e de le artarie e",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -4118,7 +4118,7 @@
   "riga": 15,
   "greco": "ντε λ(ε υ)έναι · νῶσαι ρεστρύνγγαι · σενῶ",
   "traslitterazione": "nte l(e y)énai : nw̃sai restrýnggai : senw̃",
-  "interpretativa": "e de l(e v)ene no se restringe se no",
+  "interpretativa": "de l(e v)ene no se restringe se no",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -4415,7 +4415,7 @@
   "riga": 16,
   "greco": "καουτέριοι · σε πόταινο φάραι · ἐ",
   "traslitterazione": "kaoytérioi : se pótaino fárai : e͗",
-  "interpretativa": "cauterii se poteno fare",
+  "interpretativa": "cauterii se poteno fare e",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -4424,7 +4424,7 @@
   "riga": 17,
   "greco": "ἤν σπεσζιάλαι · μέμπραι έ ντα εἰν",
   "traslitterazione": "j͗́n spesziálai : mémprai é nta ei͗n",
-  "interpretativa": "e in speçiale membre e da in",
+  "interpretativa": "in speçiale membre e da in",
   "parola_spezzata_a_fine_rigo": true
  },
  {
@@ -4721,7 +4721,7 @@
   "riga": 18,
   "greco": "λλαὶ ματούρατίβαι · φραίειδαι · ἐ",
   "traslitterazione": "llaì matoýratívai : fraíeidai : e͗",
-  "interpretativa": "lle maturative freide",
+  "interpretativa": "lle maturative freide e",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -4730,7 +4730,7 @@
   "riga": 19,
   "greco": "λὸ κομενζαμέντο · φραίειδαι · κωνβὲν",
   "traslitterazione": "lò komenzaménto : fraíeidai : kwnvèn",
-  "interpretativa": "e [in] lo comenzamento. Freide conven",
+  "interpretativa": "[in] lo comenzamento. Freide conven",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -4991,7 +4991,7 @@
   "riga": 17,
   "greco": "τω κ(αὶ) μπάσθαι · ἃ ἥνσπεσύραι · ὲ",
   "traslitterazione": "tw k(aì) mpásẗai : a͑̀ j͑́nspesýrai : è",
-  "interpretativa": "to ch(e) baste a inspesire.",
+  "interpretativa": "to ch(e) baste a inspesire. E",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -5000,7 +5000,7 @@
   "riga": 18,
   "greco": "σίενο τούται μεσκλάται · εἲνσέμαι ·",
   "traslitterazione": "síeno toýtai mesklátai : ei͗̀nsémai :",
-  "interpretativa": "E sieno tute mesclate inseme",
+  "interpretativa": "sieno tute mesclate inseme",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -5144,7 +5144,7 @@
   "riga": 2,
   "greco": "ἀσάει οὔτιλαι · ἐ κονβενιένται · ἐ",
   "traslitterazione": "a͗sáei oy͗́tilai : e͗ konveniéntai : e͗",
-  "interpretativa": "asai utile e conveniente,",
+  "interpretativa": "asai utile e conveniente, e",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -5153,7 +5153,7 @@
   "riga": 3,
   "greco": "μαϊωρμέντε · σὲ λα πουργατιοῦν ·",
   "traslitterazione": "maïwrménte : sè la poyrgatioỹn :",
-  "interpretativa": "e maiormente se la purgatiun",
+  "interpretativa": "maiormente se la purgatiun",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -5288,7 +5288,7 @@
   "riga": 18,
   "greco": "ντόσω ρεσόλυαι · τοῦτα ματαίρια",
   "traslitterazione": "ntósw resólyai : toỹta mataíria",
-  "interpretativa": "doso [e] resolve tuta materia freida",
+  "interpretativa": "doso [e] resolve tuta materia",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -5297,7 +5297,7 @@
   "riga": 19,
   "greco": "φραίηδα · ὲ βυσκόζα ὲν ντε φάλα κώ",
   "traslitterazione": "fraíjda : è vyskóza èn nte fála kẃ",
-  "interpretativa": "e viscosa e de[s]fa la co",
+  "interpretativa": "freida e viscosa e de[s]fa la co",
   "parola_spezzata_a_fine_rigo": true
  },
  {
@@ -5576,7 +5576,7 @@
   "riga": 18,
   "greco": "βερμέγλιαι ἔσπέζτε μάσθητζαι · ξύλω",
   "traslitterazione": "vermégliai e͗́spézte másẗjtzai : xýlw",
-  "interpretativa": "vermeglie e speçe mastiçe, xilobalsamo,",
+  "interpretativa": "vermeglie e speçe mastiçe,",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -5585,7 +5585,7 @@
   "riga": 19,
   "greco": "μπαλσάμω καρπῶ μπαλσάμω · τζυνα",
   "traslitterazione": "mpalsámw karpw̃ mpalsámw : tzyna",
-  "interpretativa": "carpobalsamo, çina",
+  "interpretativa": "xilobalsamo, carpobalsamo, çina",
   "parola_spezzata_a_fine_rigo": true
  },
  {
@@ -5639,7 +5639,7 @@
   "riga": 25,
   "greco": "ματαίρια φραίειδα · κορένται ἐ",
   "traslitterazione": "mataíria fraíeida : koréntai e͗",
-  "interpretativa": "materia freida corente",
+  "interpretativa": "materia freida corente e",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -5648,7 +5648,7 @@
   "riga": 26,
   "greco": "κονπόσθα ἀ ντεφενσάραι · λαὶ α",
   "traslitterazione": "konpósẗa a͗ ntefensárai : laì a",
-  "interpretativa": "e conposta [e] a defensare le a",
+  "interpretativa": "conposta [e] a defensare le a",
   "parola_spezzata_a_fine_rigo": true
  },
  {
@@ -6827,7 +6827,7 @@
   "riga": 28,
   "greco": "βακουάνω κόλερα ὲ οὔμωρ ἀδούσθαι",
   "traslitterazione": "vakoyánw kólera è oy͗́mwr a͗doýsẗai",
-  "interpretativa": "vacuano colera e umor adusto e",
+  "interpretativa": "vacuano colera e umor adusto",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -6836,7 +6836,7 @@
   "riga": 29,
   "greco": "ὲ φλέμουα · σάλσα · ἐ τούτα ματαίρ",
   "traslitterazione": "è flémoya : sálsa : e͗ toýta mataír",
-  "interpretativa": "fleuma salsa e tuta mater",
+  "interpretativa": "e fleuma salsa e tuta mater",
   "parola_spezzata_a_fine_rigo": true
  },
  {
@@ -7214,7 +7214,7 @@
   "riga": 6,
   "greco": "ρεζηπαι μάλυαι κώται · έ",
   "traslitterazione": "rezjpai mályai kẃtai : é",
-  "interpretativa": "Rezipe malve cote",
+  "interpretativa": "Rezipe malve cote e",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -7223,7 +7223,7 @@
   "riga": 7,
   "greco": "μωντάται · ἐμπὲν πυγάται · λύμπρα",
   "traslitterazione": "mwntátai : e͗mpèn pygátai : lýmpra",
-  "interpretativa": "e mondate e ben pigate libra",
+  "interpretativa": "mondate e ben pigate libra",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -7349,7 +7349,7 @@
   "riga": 21,
   "greco": "ὲσύαγαι μύσω γράσω ντὲ πόρκω · ὁ μ",
   "traslitterazione": "èsýagai mýsw grásw ntè pórkw : o͑ m",
-  "interpretativa": "e siage miso graso de porco",
+  "interpretativa": "e siage miso graso de porco o",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -7358,7 +7358,7 @@
   "riga": 22,
   "greco": "πούρω · τάντω κ(αὶ) λα μιτάτε · ντὲ λαι",
   "traslitterazione": "poýrw : tántw k(aì) la mitáte : ntè lai",
-  "interpretativa": "o buro, tanto ch’(è) la mitate de le",
+  "interpretativa": "buro, tanto ch’(è) la mitate de le",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -7718,7 +7718,7 @@
   "riga": 29,
   "greco": "τοῦται κέσται <κέσται> κῶσαι · πιστάται · ἐμ",
   "traslitterazione": "toỹtai késtai <késtai> kw̃sai : pistátai : e͗m",
-  "interpretativa": "tute q(u)este cose pistate",
+  "interpretativa": "tute q(u)este cose pistate e",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -7727,7 +7727,7 @@
   "riga": 30,
   "greco": "πολείτ · ἐν ντὰ ὄλιω ὲ λα τζέρα · ἐ κόλα",
   "traslitterazione": "poleít : e͗n ntà o͗́liw è la tzéra : e͗ kóla",
-  "interpretativa": "e bolit(e) e da olio e la çera, e cola",
+  "interpretativa": "bolit(e) e da olio e la çera, e cola",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -7898,8 +7898,8 @@
   "riga": 16,
   "greco": "κοντινουὰμέντε · σία λασάτω · κέστω ὄ",
   "traslitterazione": "kontinoyàménte : sía lasátw : késtw o͗́",
-  "interpretativa": "continuamente [e] sia lasciato q(u)esto",
-  "parola_spezzata_a_fine_rigo": false
+  "interpretativa": "continuamente [e] sia lasciato q(u)esto o",
+  "parola_spezzata_a_fine_rigo": true
  },
  {
   "carta": "147r",
@@ -7907,7 +7907,7 @@
   "riga": 17,
   "greco": "λιο · ὰλλὰ σῶα φόρτζια · ἐ ἡνπιάσθρω",
   "traslitterazione": "lio : àllà sw̃a fórtzia : e͗ j͑npiásẗrw",
-  "interpretativa": "olio alla soa forzia. E inpiastro",
+  "interpretativa": "lio alla soa forzia. E inpiastro",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -9293,7 +9293,7 @@
   "riga": 13,
   "greco": "ρὰ κέλαι · ἔ μωλύφυκα εἴν μ",
   "traslitterazione": "rà kélai : e͗́ mwlýfyka ei͗́n m",
-  "interpretativa": "ra q(u)ele e molifica in br(ev)e.",
+  "interpretativa": "ra q(u)ele e molifica in",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -9302,7 +9302,7 @@
   "riga": 14,
   "greco": "πρ(έυ)αι · Κάπλ κύντω ντὲ με",
   "traslitterazione": "pr(éy)ai : Kápl kýntw ntè me",
-  "interpretativa": "Cap(itu)l(o) q(u)into: de me",
+  "interpretativa": "br(ev)e. Cap(itu)l(o) q(u)into: de me",
   "parola_spezzata_a_fine_rigo": true
  },
  {
@@ -9626,7 +9626,7 @@
   "riga": 23,
   "greco": "ντὲ ὄρδιο · <φὲν γρέκω · οὔνζαι δούε ·",
   "traslitterazione": "ntè o͗́rdio : <fèn grékw : oy͗́nzai doýe :",
-  "interpretativa": "de ordio q(u)ela",
+  "interpretativa": "de ordio",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -9635,7 +9635,7 @@
   "riga": 24,
   "greco": "φαρίνα ντὲ ὄρδιο> κέλα κ(αὶ) μπάσθαι ·",
   "traslitterazione": "farína ntè o͗́rdio> kéla k(aì) mpásẗai :",
-  "interpretativa": "ch(e) baste",
+  "interpretativa": "q(u)ela ch(e) baste",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -9689,7 +9689,7 @@
   "riga": 30,
   "greco": "λύβρα μέζα ::· μέλαι ροζάτω κολὰτω ούνζαι κατουωρ · μὺρα οὔνζα οὔνα · φαρίνα ντὲ ὄρδιο : τάντε κ(αὶ) μπάσθα : ἀ",
   "traslitterazione": "lývra méza ::: mélai rozátw kolàtw oýnzai katoywr : mỳra oy͗́nza oy͗́na : farína ntè o͗́rdio : tánte k(aì) mpásẗa : a͗",
-  "interpretativa": "livra meza; mele rosato colato unze q(u)atuor; mira unza una; farina de ordio tante ch(e) basta",
+  "interpretativa": "livra meza; mele rosato colato unze q(u)atuor; mira unza una; farina de ordio tante ch(e) basta a",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -9698,7 +9698,7 @@
   "riga": 31,
   "greco": "εἰν σπεσείραι ·",
   "traslitterazione": "ei͗n speseírai :",
-  "interpretativa": "a inspesire;",
+  "interpretativa": "inspesire;",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -10544,8 +10544,8 @@
   "riga": 31,
   "greco": "πελάτω · κέστω οὐνγγουέντω · <οὔνγγου",
   "traslitterazione": "pelátw : késtw oy͗nggoyéntw : <oy͗́nggoy",
-  "interpretativa": "pelato q(u)esto unguento",
-  "parola_spezzata_a_fine_rigo": false
+  "interpretativa": "pelato q(u)esto unguen",
+  "parola_spezzata_a_fine_rigo": true
  },
  {
   "carta": "149r",
@@ -10553,7 +10553,7 @@
   "riga": 32,
   "greco": "ἔντω> βέρδαι ·:-",
   "traslitterazione": "e͗́ntw> vérdai ::-",
-  "interpretativa": "verde.",
+  "interpretativa": "to verde.",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -10598,7 +10598,7 @@
   "riga": 5,
   "greco": "λαὶ φύστουλαι ντελαι μέμπραι · έ",
   "traslitterazione": "laì fýstoylai ntelai mémprai : é",
-  "interpretativa": "le fistule de le membre",
+  "interpretativa": "le fistule de le membre [et è apelato polvere de afodili] e",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -10607,7 +10607,7 @@
   "riga": 6,
   "greco": "λαὶ μυνυστρατιῶναι · σίαι κέσται ·",
   "traslitterazione": "laì mynystratiw̃nai : síai késtai :",
-  "interpretativa": "[et è apelato polvere de afodili] e la ministratione sì è q(u)esta.",
+  "interpretativa": "la ministratione sì è q(u)esta.",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -10697,7 +10697,7 @@
   "riga": 16,
   "greco": "ντελ ορπιμέντω · σεδεαζάται · έν",
   "traslitterazione": "ntel orpiméntw : sedeazátai : én",
-  "interpretativa": "del orpimento sedeazate",
+  "interpretativa": "del orpimento sedeazate e",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -10706,7 +10706,7 @@
   "riga": 17,
   "greco": "ντελὰ καούτζει · έ κάντω μετρά",
   "traslitterazione": "ntelà kaoýtzei : é kántw metrá",
-  "interpretativa": "e de la calçi. E q(u)ando metra",
+  "interpretativa": "de la calçi. E q(u)ando metra",
   "parola_spezzata_a_fine_rigo": true
  },
  {
@@ -11732,7 +11732,7 @@
   "riga": 6,
   "greco": "να · λεσιῶναι · ἐ μωντικατιῶναι · ἐ",
   "traslitterazione": "na : lesiw̃nai : e͗ mwntikatiw̃nai : e͗",
-  "interpretativa": "na lesione e mo[r]dicatione,",
+  "interpretativa": "na lesione e mo[r]dicatione, e",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -11741,7 +11741,7 @@
   "riga": 7,
   "greco": "φαὺενίραι · μπόνα ντιγγεστιῶναι ·",
   "traslitterazione": "faỳenírai : mpóna ntiggestiw̃nai :",
-  "interpretativa": "e fa venire bona digestione.",
+  "interpretativa": "fa venire bona digestione.",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -11912,7 +11912,7 @@
   "riga": 26,
   "greco": "κάρναι · ἐ <ντὲ συ · βὰ> · λεσανΐε · ἐ ντὲ",
   "traslitterazione": "kárnai : e͗ <ntè sy : và> : lesanḯe : e͗ ntè",
-  "interpretativa": "carne e le sanie e desica",
+  "interpretativa": "carne e le sanie e",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -11921,7 +11921,7 @@
   "riga": 27,
   "greco": "σοὶ κὰ ὤνοι · σοῦπερφλουητάτ ἐ",
   "traslitterazione": "soì kà w͗́noi : soỹperfloyjtát e͗",
-  "interpretativa": "ogni superfluitat(e)",
+  "interpretativa": "desica ogni superfluitat(e)",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -12866,7 +12866,7 @@
   "riga": 4,
   "greco": "ται κέσται κῶσαι · σοῦπρα δείται · έ",
   "traslitterazione": "tai késtai kw̃sai : soỹpra deítai : é",
-  "interpretativa": "te q(u)este cose supradite",
+  "interpretativa": "te q(u)este cose supradite e",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -12875,7 +12875,7 @@
   "riga": 5,
   "greco": "δώει μπιάνγγοι ντέ ὄβω · ε̃τ ὲ ἀ",
   "traslitterazione": "dẃei mpiánggoi nté o͗́vw : ẽt è a͗",
-  "interpretativa": "e [incorporate cun] doi bianghi de ovo, et è a",
+  "interpretativa": "[incorporate cun] doi bianghi de ovo, et è a",
   "parola_spezzata_a_fine_rigo": true
  },
  {
@@ -13037,7 +13037,7 @@
   "riga": 23,
   "greco": "ε̃τ ὲ ὰπελάτω · οὔνγγουνἔντω · ντέ",
   "traslitterazione": "ẽt è àpelátw : oy͗́nggoyne͗́ntw : nté",
-  "interpretativa": "et è apelato unguento de mumia.",
+  "interpretativa": "et è apelato unguento de",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -13046,7 +13046,7 @@
   "riga": 24,
   "greco": "μοῦμια · πόλβερ κονσωλιδατί",
   "traslitterazione": "moỹmia : pólver konswlidatí",
-  "interpretativa": "Polver consolidati",
+  "interpretativa": "mumia. Polver consolidati",
   "parola_spezzata_a_fine_rigo": true
  },
  {
@@ -13109,7 +13109,7 @@
   "riga": 31,
   "greco": "καλτζετούμενον τζῶαι · ρἅμω · ὅ",
   "traslitterazione": "kaltzetoýmenon tzw̃ai : ra͑́mw : o͑́",
-  "interpretativa": "calçetumemon çoè ramo",
+  "interpretativa": "calçetumemon çoè ramo o",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -13118,7 +13118,7 @@
   "riga": 32,
   "greco": "αμπατετούρα · ντεράμω μπρου",
   "traslitterazione": "ampatetoýra : nterámw mproy",
-  "interpretativa": "o abatetura de ramo bru",
+  "interpretativa": "abatetura de ramo bru",
   "parola_spezzata_a_fine_rigo": true
  },
  {
@@ -13271,8 +13271,8 @@
   "riga": 16,
   "greco": "ντε δραγοῦν δράγαντι · γόμα · ἀ",
   "traslitterazione": "nte dragoỹn dráganti : góma : a͗",
-  "interpretativa": "de dragun, draganti, goma",
-  "parola_spezzata_a_fine_rigo": false
+  "interpretativa": "de dragun, draganti, goma a",
+  "parola_spezzata_a_fine_rigo": true
  },
  {
   "carta": "151v",
@@ -13280,7 +13280,7 @@
   "riga": 17,
   "greco": "ράμπικα · μάστιτζοι · ἄννε · οὔνζαι ·",
   "traslitterazione": "rámpika : mástitzoi : a͗́nne : oy͗́nzai :",
-  "interpretativa": "arabica, mastiçi anne unze",
+  "interpretativa": "rabica, mastiçi anne unze",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -13424,7 +13424,7 @@
   "riga": 33,
   "greco": "κ(αὶ) ἔσεν ντέ φόρα · ντελῶ λένιο · κ(αὶ) αἴ ·",
   "traslitterazione": "k(aì) e͗́sen nté fóra : ntelw̃ lénio : k(aì) ai͗́ :",
-  "interpretativa": "ch(e) esce de fora de lo legno [março] ch(e)",
+  "interpretativa": "ch(e) esce de fora de lo legno [março] ch(e) è",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -13433,7 +13433,7 @@
   "riga": 1,
   "greco": "ἀπελάτω · καρώλους · ἄννε οὔν",
   "traslitterazione": "a͗pelátw : karẃloys : a͗́nne oy͗́n",
-  "interpretativa": "è apelato carolus anne un",
+  "interpretativa": "apelato carolus anne un",
   "parola_spezzata_a_fine_rigo": true
  },
  {
@@ -14180,7 +14180,7 @@
   "riga": 22,
   "greco": "δούαι · ἐσίενο πιστάτ · μόλτω μπέναι · έ",
   "traslitterazione": "doýai : e͗síeno pistát : móltw mpénai : é",
-  "interpretativa": "due; e sieno pistat(i) molto bene",
+  "interpretativa": "due; e sieno pistat(i) molto bene e",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -14189,7 +14189,7 @@
   "riga": 23,
   "greco": "σίενο μεσκλάται · κοῦν τρὲ οὔνζαι ντὲμέλε ·",
   "traslitterazione": "síeno mesklátai : koỹn trè oy͗́nzai ntèméle :",
-  "interpretativa": "e sieno mesclate cun tre unze de mele",
+  "interpretativa": "sieno mesclate cun tre unze de mele",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -14360,7 +14360,7 @@
   "riga": 28,
   "greco": "λὸ ὰλούμε · ἀμανέρα · ντὲ καστάνια",
   "traslitterazione": "lò àloýme : a͗manéra : ntè kastánia",
-  "interpretativa": "lo alume [de feçia] a manera de castagna",
+  "interpretativa": "lo alume [de feçia] a manera de castagna [e sia ben fermato supra lo loco che vorai vulçerare].",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -14369,7 +14369,7 @@
   "riga": 29,
   "greco": "ἄλτρω βουλτζερατίβω ·",
   "traslitterazione": "a͗́ltrw voyltzeratívw :",
-  "interpretativa": "[e sia ben fermato supra lo loco che vorai vulçerare]. Altro vulçerativo",
+  "interpretativa": "Altro vulçerativo",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -14576,7 +14576,7 @@
   "riga": 20,
   "greco": "τζεράρε · ἄλτρω",
   "traslitterazione": "tzeráre : a͗́ltrw",
-  "interpretativa": "çerare. Altro a q(u)esto",
+  "interpretativa": "çerare. Altro",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -14585,7 +14585,7 @@
   "riga": 21,
   "greco": "ἀ κέστω μεδεσίμω · λεβάτω · λὸ κα",
   "traslitterazione": "a͗ késtw medesímw : levátw : lò ka",
-  "interpretativa": "medesimo. [Reçipe cantarides], levato lo ca",
+  "interpretativa": "a q(u)esto medesimo. [Reçipe cantarides], levato lo ca",
   "parola_spezzata_a_fine_rigo": true
  },
  {
@@ -16277,7 +16277,7 @@
   "riga": 18,
   "greco": "τα · ὲ λὸ σούκω · ντὲ κέλα · πὲρφέτα · ἀ",
   "traslitterazione": "ta : è lò soýkw : ntè kéla : pèrféta : a͗",
-  "interpretativa": "ta, e lo suco de q(u)ela profeta",
+  "interpretativa": "ta, e lo suco de q(u)ela profeta a",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -16286,7 +16286,7 @@
   "riga": 19,
   "greco": "λαγρὸνσέτζα ντὲ λὰ κόρνεα · έ άλ",
   "traslitterazione": "lagrònsétza ntè là kórnea : é ál",
-  "interpretativa": "a la groseza de la cornea e al",
+  "interpretativa": "la groseza de la cornea e al",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -16322,7 +16322,7 @@
   "riga": 23,
   "greco": "ὰλλὰ φύστουλαι ἐ ντὲστρούαι κέλαι · ἔ",
   "traslitterazione": "àllà fýstoylai e͗ ntèstroýai kélai : e͗́",
-  "interpretativa": "alle fistule e destrue q(u)ele.",
+  "interpretativa": "alle fistule e destrue q(u)ele. E",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -16331,7 +16331,7 @@
   "riga": 24,
   "greco": "περφέτα · ά λαυαμέντο · ντὲ κέλαι ·",
   "traslitterazione": "perféta : á layaménto : ntè kélai :",
-  "interpretativa": "E profeta a lavamento de q(u)ele",
+  "interpretativa": "profeta a lavamento de q(u)ele",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -16745,7 +16745,7 @@
   "riga": 6,
   "greco": "δαι · περ σώα · ὄπερα · ρεσόλβαι · αί",
   "traslitterazione": "dai : per sẃa : o͗́pera : resólvai : aí",
-  "interpretativa": "de per soa opera [o con altro] resolve",
+  "interpretativa": "de per soa opera [o con altro] resolve e",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -16754,7 +16754,7 @@
   "riga": 7,
   "greco": "ματούρα · ἐ σίαι ἢν πλασθράτω · σοῦ",
   "traslitterazione": "matoýra : e͗ síai j͗̀n plasẗrátw : soỹ",
-  "interpretativa": "e matura. E si è inplastrato su",
+  "interpretativa": "matura. E si è inplastrato su",
   "parola_spezzata_a_fine_rigo": true
  },
  {
@@ -17123,7 +17123,7 @@
   "riga": 16,
   "greco": "λυδα · λ(ε υ)ουλτζέραι · ὲσάνα κέλα :",
   "traslitterazione": "lyda : l(e y)oyltzérai : èsána kéla :",
-  "interpretativa": "lida l(e v)ulçere e sana q(u)ele. Aranea",
+  "interpretativa": "lida l(e v)ulçere e sana q(u)ele.",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -17132,7 +17132,7 @@
   "riga": 17,
   "greco": "άράνεα τέλα στρένζαι ·",
   "traslitterazione": "áránea téla strénzai :",
-  "interpretativa": "tela strenze",
+  "interpretativa": "Aranea tela strenze",
   "parola_spezzata_a_fine_rigo": false
  },
  {
@@ -17195,8 +17195,8 @@
   "riga": 24,
   "greco": "κοῦν βύνω σοῦπρα λοι καπέλοι · κ(αὶ) κά",
   "traslitterazione": "koỹn výnw soỹpra loi kapéloi : k(aì) ká",
-  "interpretativa": "cun vino supra li capeli ch(e)",
-  "parola_spezzata_a_fine_rigo": false
+  "interpretativa": "cun vino supra li capeli ch(e) ca",
+  "parola_spezzata_a_fine_rigo": true
  },
  {
   "carta": "156v",
@@ -17204,7 +17204,7 @@
   "riga": 25,
   "greco": "δενο · βέδα · κ(αὶ) νῶ κάδενο πρὸφέτα ·",
   "traslitterazione": "deno : véda : k(aì) nw̃ kádeno pròféta :",
-  "interpretativa": "cadeno, veda ch(e) no cadeno [e] profeta",
+  "interpretativa": "deno, veda ch(e) no cadeno [e] profeta",
   "parola_spezzata_a_fine_rigo": false
  },
  {
