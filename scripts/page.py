@@ -20,7 +20,12 @@ nav.bar .in{max-width:72rem;margin:0 auto;display:flex;flex-wrap:wrap;gap:.35rem
 nav.bar a{text-decoration:none;color:var(--muted)}
 nav.bar a:hover{color:var(--ink);text-decoration:underline}
 nav.bar label{margin-left:auto;display:flex;align-items:center;gap:.45rem;cursor:pointer;font-weight:600}
-nav.bar input{width:1.05rem;height:1.05rem;accent-color:var(--lat)}
+nav.bar input{appearance:none;-webkit-appearance:none;margin:0;width:2.3rem;height:1.25rem;border-radius:1rem;background:#c9c5bb;position:relative;cursor:pointer;transition:background .15s;flex:none}
+nav.bar input::before{content:"";position:absolute;top:.15rem;left:.15rem;width:.95rem;height:.95rem;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.3);transition:transform .15s}
+nav.bar input:checked{background:var(--lat)}
+nav.bar input:checked::before{transform:translateX(1.05rem)}
+nav.bar input:focus-visible{outline:2px solid var(--lat);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){nav.bar input,nav.bar input::before{transition:none}}
 main{padding:1.5rem 1.25rem 3rem}
 .intro{color:#3f3d39;max-width:44rem;font-size:.95rem}
 .legend{display:flex;flex-wrap:wrap;gap:.3rem 1.4rem;font-size:.85rem;color:var(--muted);margin:.8rem 0 0}
@@ -158,7 +163,7 @@ def build_page(lines, rubrics, notes, render):
 <p>PhD candidate, Dottorato in Italianistica · Dipartimento di Studi Umanistici, Università Ca’ Foscari Venezia</p>
 </div></header>
 <div class="warn"><div class="in"><b>Avvertenza.</b> Questo lavoro è un <i>work in progress</i> realizzato con l’ausilio dell’intelligenza artificiale e non è ancora stato sottoposto a revisione.</div></div>
-<nav class="bar"><div class="in">%s<label><input type="checkbox" id="sw"> Traslitterazione</label></div></nav>
+<nav class="bar"><div class="in">%s<label><input type="checkbox" role="switch" id="sw"> Traslitterazione</label></div></nav>
 <main>
 <p class="intro">Prototipo di allineamento riga per riga. Per ogni rigo del manoscritto si leggono la trascrizione in caratteri greci, la traslitterazione in caratteri latini (attivabile con il comando in alto) e la trascrizione interpretativa. La traslitterazione e la distribuzione della trascrizione interpretativa sui righi sono generate automaticamente; quando una parola greca è spezzata fra due righi, la parola interpretativa è divisa nel punto corrispondente (il trattino grigio a fine rigo è un segnale redazionale, assente nel manoscritto).</p>
 <p class="intro">Le note sono a margine, accanto al rigo a cui si riferiscono; su schermi stretti si aprono toccando il numero di richiamo.</p>
