@@ -8,11 +8,11 @@ CSS = """
 html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:inherit}
-header.top{background:#1d2422;color:#f4f1ea;padding:2.2rem 1.25rem 1.8rem}
+header.top{background:#AC0033;color:#fff;padding:2.2rem 1.25rem 1.8rem}
 header.top .in,main,footer .in{max-width:72rem;margin:0 auto}
-header.top h1{font:400 2rem/1.15 "Gentium Plus",Georgia,serif;margin:0 0 .35rem}
-header.top p{margin:.15rem 0;color:#cfcabd}
-header.top .cur{color:#f4f1ea;margin-top:.8rem}
+header.top h1{font:400 2.667rem/1.15 "Gentium Plus",Georgia,serif;margin:0 0 .35rem}
+header.top p{margin:.15rem 0;color:#f6dfe5}
+header.top .cur{color:#fff;margin-top:.8rem}
 .warn{background:#fff4d6;border-bottom:1px solid #e9d28a;color:#5b4300;padding:.7rem 1.25rem;font-size:.92rem}
 .warn .in{max-width:72rem;margin:0 auto}
 nav.bar{position:sticky;top:0;z-index:5;background:rgba(251,250,247,.96);border-bottom:1px solid var(--rule);padding:.55rem 1.25rem}
@@ -64,7 +64,7 @@ a.nb{font:600 .72rem/1 system-ui,sans-serif;color:var(--accent);text-decoration:
 }
 @media print{.mns{position:static!important;width:auto!important}}
 footer{border-top:1px solid var(--rule);padding:1.4rem 1.25rem 2.5rem;font-size:.88rem;color:var(--muted)}
-@media (max-width:540px){.ln{grid-template-columns:1.7rem 1fr}.g{font-size:1.05rem}header.top h1{font-size:1.6rem}}
+@media (max-width:540px){.ln{grid-template-columns:1.7rem 1fr}.g{font-size:1.05rem}header.top h1{font-size:2.133rem}}
 @media print{nav.bar{position:static}.ed{margin-right:0!important}}
 """
 
