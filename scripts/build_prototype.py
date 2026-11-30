@@ -632,7 +632,7 @@ def main():
     note_html, note_data = [], []
     for n, blocks_ in enumerate(notes, 1):
         body = " ".join(render(flatten(b["c"], notes=[])) for b in blocks_ if b["t"] == "Para")
-        note_html.append('<li id="n%d"><a class="nb" href="#r%d">%d</a> %s</li>' % (n, n, n, body))
+        note_html.append(body)
         note_data.append({"n": n, "testo": " ".join(
             plain(flatten(b["c"], notes=[])) for b in blocks_ if b["t"] == "Para")})
     with open(ROOT / "data" / "libro_v_note.json", "w", encoding="utf-8") as f:

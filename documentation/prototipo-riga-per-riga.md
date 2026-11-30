@@ -85,7 +85,9 @@ La divisione segue la parola greca: quando una parola greca è spezzata fra due 
 
 ## 8. La pagina
 
-`docs/index.html` è un unico file statico in italiano, modellato sull’edizione Allographica citata sopra: per ogni rigo si leggono il greco (nero), la traslitterazione (grigio, nascosta finché non si attiva l’interruttore «Traslitterazione») e l’interpretativa (blu). Sono presenti intestazioni di carta e colonna, numeri di rigo, navigazione per indice e capitoli I–X, note in fondo con rimandi nei due sensi, avvertenza sul lavoro in corso e licenza. Il carattere Gentium Plus è caricato da Google Fonts.
+`docs/index.html` è un unico file statico in italiano, modellato sull’edizione Allographica citata sopra: per ogni rigo si leggono il greco (nero), la traslitterazione (grigio, nascosta finché non si attiva l’interruttore «Traslitterazione») e l’interpretativa (blu). Sono presenti intestazioni di carta e colonna, numeri di rigo, navigazione per indice e capitoli I–X, note a margine, avvertenza sul lavoro in corso e licenza. Il carattere Gentium Plus è caricato da Google Fonts.
+
+Le note stanno nel margine destro, all’altezza del rigo che le richiama. Quando due note si sovrapporrebbero, la seconda scende quanto basta (in una quarantina di casi); passando il puntatore sul richiamo si evidenzia la nota, e viceversa. Le note sono mostrate sempre per intero. Sotto i 900 pixel di larghezza il margine non c’è: le note si aprono sotto il rigo toccando il numero di richiamo. Senza JavaScript le note compaiono sotto il rigo.
 
 ## 9. Limiti noti e passi successivi
 

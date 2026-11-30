@@ -9,14 +9,14 @@ html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:inherit}
 header.top{background:#1d2422;color:#f4f1ea;padding:2.2rem 1.25rem 1.8rem}
-header.top .in,main,footer .in{max-width:58rem;margin:0 auto}
+header.top .in,main,footer .in{max-width:72rem;margin:0 auto}
 header.top h1{font:400 2rem/1.15 "Gentium Plus",Georgia,serif;margin:0 0 .35rem}
 header.top p{margin:.15rem 0;color:#cfcabd}
 header.top .cur{color:#f4f1ea;margin-top:.8rem}
 .warn{background:#fff4d6;border-bottom:1px solid #e9d28a;color:#5b4300;padding:.7rem 1.25rem;font-size:.92rem}
-.warn .in{max-width:58rem;margin:0 auto}
+.warn .in{max-width:72rem;margin:0 auto}
 nav.bar{position:sticky;top:0;z-index:5;background:rgba(251,250,247,.96);border-bottom:1px solid var(--rule);padding:.55rem 1.25rem}
-nav.bar .in{max-width:58rem;margin:0 auto;display:flex;flex-wrap:wrap;gap:.35rem .9rem;align-items:center;font-size:.88rem}
+nav.bar .in{max-width:72rem;margin:0 auto;display:flex;flex-wrap:wrap;gap:.35rem .9rem;align-items:center;font-size:.88rem}
 nav.bar a{text-decoration:none;color:var(--muted)}
 nav.bar a:hover{color:var(--ink);text-decoration:underline}
 nav.bar label{margin-left:auto;display:flex;align-items:center;gap:.45rem;cursor:pointer;font-weight:600}
@@ -30,7 +30,7 @@ h2.ch{font:600 1.15rem/1.3 system-ui,sans-serif;margin:2.4rem 0 .2rem;padding-to
 h3.col{font:600 .78rem/1 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:1.7rem 0 .5rem;display:flex;align-items:center;gap:.7rem}
 h3.col::after{content:"";flex:1;border-top:1px solid var(--rule)}
 .ln{display:grid;grid-template-columns:2.3rem 1fr;column-gap:.6rem;padding:.28rem 0;border-bottom:1px dotted var(--rule)}
-.ln .n{grid-row:1 / span 3;font-size:.72rem;color:#b3ada0;text-align:right;padding-top:.3rem;font-variant-numeric:tabular-nums}
+.ln .n{grid-row:1 / span 4;font-size:.72rem;color:#b3ada0;text-align:right;padding-top:.3rem;font-variant-numeric:tabular-nums}
 .ln.five .n{color:var(--ink);font-weight:700}
 .g,.t{font-family:"Gentium Plus","Gentium","SBL Greek","New Athena Unicode",Georgia,serif}
 .g{font-size:1.14rem;line-height:1.45}
@@ -41,22 +41,67 @@ body.tr .t{display:block}
 .g sup,.t sup{font-size:.72em;line-height:0}
 a.nc{font:600 .66rem/1 system-ui,sans-serif;vertical-align:super;color:var(--accent);text-decoration:none;margin:0 .1em;padding:0 .1em}
 a.nc:hover,a.nc:focus{text-decoration:underline}
-section.notes{margin-top:3rem;border-top:2px solid var(--ink);padding-top:.9rem}
-section.notes h2{font:600 1.15rem/1.3 system-ui,sans-serif;margin:0 0 .8rem}
-section.notes ol{list-style:none;margin:0;padding:0;font:1rem/1.45 "Gentium Plus",Georgia,serif;columns:24rem 2;column-gap:2.2rem}
-section.notes li{break-inside:avoid;margin:0 0 .45rem;padding-left:2.4rem;text-indent:-2.4rem}
-section.notes li:target{background:#fff4d6}
-a.nb{font-family:system-ui,sans-serif;font-size:.85rem;display:inline-block;width:2rem;margin-right:.4rem;text-align:right;text-indent:0;color:var(--accent);font-weight:600;text-decoration:none}
+.ed{position:relative}
+.mns{margin:.35rem 0 .2rem;grid-column:2}
+.mn{font:.92rem/1.4 "Gentium Plus",Georgia,serif;color:#3f3d39;margin:0 0 .45rem;padding-left:.6rem;border-left:2px solid var(--rule);display:grid;grid-template-columns:auto 1fr;column-gap:.45rem;align-items:baseline}
+.mn .body{min-width:0}
+.mn.hi,.mn:target{border-left-color:var(--accent);background:#fff4d6}
+a.nc.hi{background:#fff4d6;outline:1px solid #e9d28a}
+a.nb{font:600 .72rem/1 system-ui,sans-serif;color:var(--accent);text-decoration:none}
+@media (min-width:900px){
+ .js .ed{margin-right:42%}
+ .js .ln{position:relative}
+ .js .mns{position:absolute;left:calc(100% + 2rem);top:0;width:calc(72.4% - 2rem);margin:0;padding-top:.3rem}
+}
+@media (max-width:899.98px){
+ .js .mns{display:none}
+ .js .ln.open .mns{display:block}
+}
+@media print{.mns{position:static!important;width:auto!important}}
 footer{border-top:1px solid var(--rule);padding:1.4rem 1.25rem 2.5rem;font-size:.88rem;color:var(--muted)}
 @media (max-width:540px){.ln{grid-template-columns:1.7rem 1fr}.g{font-size:1.05rem}header.top h1{font-size:1.6rem}}
-@media print{nav.bar{position:static}}
+@media print{nav.bar{position:static}.ed{margin-right:0!important}}
 """
 
 JS = """
-(function(){var c=document.getElementById('sw');var on=false;
-try{on=localStorage.getItem('translit')==='1'}catch(e){}
-function set(v){document.body.classList.toggle('tr',v);c.checked=v;try{localStorage.setItem('translit',v?'1':'0')}catch(e){}}
-set(on);c.addEventListener('change',function(){set(c.checked)});})();
+(function(){
+document.documentElement.classList.add('js');
+var c=document.getElementById('sw'),wide=window.matchMedia('(min-width:900px)');
+var boxes=[].slice.call(document.querySelectorAll('.mns'));
+function layout(){
+  var i,tops=[],hs=[];
+  for(i=0;i<boxes.length;i++){boxes[i].style.top=''}
+  if(!wide.matches)return;
+  for(i=0;i<boxes.length;i++){var r=boxes[i].getBoundingClientRect();tops.push(r.top+window.scrollY);hs.push(r.height)}
+  var bottom=-1e9,shift=[];
+  for(i=0;i<boxes.length;i++){var s=Math.max(0,bottom+6-tops[i]);shift.push(s);bottom=tops[i]+s+hs[i]}
+  for(i=0;i<boxes.length;i++){if(shift[i])boxes[i].style.top=shift[i]+'px'}
+}
+function refresh(){layout()}
+var on=false;try{on=localStorage.getItem('translit')==='1'}catch(e){}
+function set(v){document.body.classList.toggle('tr',v);c.checked=v;try{localStorage.setItem('translit',v?'1':'0')}catch(e){}refresh()}
+set(on);c.addEventListener('change',function(){set(c.checked)});
+var t;window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(refresh,150)});
+window.addEventListener('load',refresh);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(refresh);
+function pair(a){return document.getElementById('n'+a.id.slice(1))}
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a.nc');if(!a)return;
+  e.preventDefault();
+  var n=pair(a);if(!n)return;
+  if(!wide.matches){a.closest('.ln').classList.toggle('open');return}
+  n.scrollIntoView({block:'nearest'});
+  n.classList.add('hi');setTimeout(function(){n.classList.remove('hi')},1600);
+});
+function hov(e,v){
+  var a=e.target.closest&&e.target.closest('a.nc'),n;
+  if(a){n=pair(a);if(n)n.classList.toggle('hi',v);return}
+  n=e.target.closest&&e.target.closest('.mn');
+  if(n){a=document.getElementById('r'+n.id.slice(1));if(a)a.classList.toggle('hi',v)}
+}
+document.addEventListener('mouseover',function(e){hov(e,true)});
+document.addEventListener('mouseout',function(e){hov(e,false)});
+})();
 """
 
 
@@ -80,14 +125,20 @@ def build_page(lines, rubrics, notes, render):
         n = ln["n"]
         five = " five" if n and n % 5 == 0 else ""
         lat = render(ln["lat"])
+        nums = [c[2] for c in ln["chars"] + ln["lat"] if c[2] is not None]
+        side = ""
+        if nums:
+            side = '<div class="mns">%s</div>' % "".join(
+                '<aside class="mn" id="n%d"><a class="nb" href="#r%d">%d</a>'
+                '<span class="body">%s</span></aside>' % (k, k, k, notes[k - 1]) for k in nums)
         body.append(
             '<div class="ln%s"><span class="n">%s</span><div class="g" lang="grc">%s</div>'
-            '<div class="t">%s</div><div class="i%s" lang="it">%s</div></div>'
+            '<div class="t">%s</div><div class="i%s" lang="it">%s</div>%s</div>'
             % (five, n if n is not None else "", render(ln["chars"]) or "&nbsp;",
-               render(ln["tr"], "plain") or "&nbsp;", "" if lat else " none", lat or "–"))
+               render(ln["tr"], "plain") or "&nbsp;", "" if lat else " none", lat or "–", side))
     nav = ['<a href="#indice">Indice</a>'] + \
           ['<a href="#cap%d">%s</a>' % (k + 1, ROMAN[k]) for k in range(len(rubrics))] + \
-          ['<a href="#note">Note</a>']
+          []
     return """<!DOCTYPE html>
 <html lang="it">
 <head>
@@ -110,14 +161,14 @@ def build_page(lines, rubrics, notes, render):
 <nav class="bar"><div class="in">%s<label><input type="checkbox" id="sw"> Traslitterazione</label></div></nav>
 <main>
 <p class="intro">Prototipo di allineamento riga per riga. Per ogni rigo del manoscritto si leggono la trascrizione in caratteri greci, la traslitterazione in caratteri latini (attivabile con il comando in alto) e la trascrizione interpretativa. La traslitterazione e la distribuzione della trascrizione interpretativa sui righi sono generate automaticamente; quando una parola greca è spezzata fra due righi, la parola interpretativa è divisa nel punto corrispondente (il trattino grigio a fine rigo è un segnale redazionale, assente nel manoscritto).</p>
+<p class="intro">Le note sono a margine, accanto al rigo a cui si riferiscono; su schermi stretti si aprono toccando il numero di richiamo.</p>
 <p class="legend"><span class="lg"><b>nero</b> caratteri greci</span><span class="lt"><b>grigio</b> traslitterazione</span><span class="li"><b>blu</b> trascrizione interpretativa</span></p>
+<div class="ed">
 %s
-<section class="notes" id="note"><h2>Note</h2><ol>
-%s
-</ol></section>
+</div>
 </main>
 <footer><div class="in">© Antonio Pagliara. Edizione distribuita con licenza <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it" rel="license">Creative Commons Attribuzione – Condividi allo stesso modo 4.0 Internazionale (CC BY-SA 4.0)</a>.</div></footer>
 <script>%s</script>
 </body>
 </html>
-""" % (CSS, "".join(nav), "\n".join(body), "\n".join(notes), JS)
+""" % (CSS, "".join(nav), "\n".join(body), JS)
